@@ -1,4 +1,4 @@
-# Scout feed, last run 2026-11-22 21:06 UK
+# Scout feed, last run 2026-11-30 21:03 UK
 
 | Pri | Firm | Role | Type | Deadline | Rolling | Status | Found | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -90,7 +90,9 @@
 | P1 | targetjobs | 2027 Audit Summer Internship Programme | summer | 2026-11-22 |  | eligible | 2026-11-22 | [open](https://ad.doubleclick.net/ddm/clk/651813602;457700165;c) |
 | P1 | ING | Internship Corporate Finance - FIG M&A (FI Advisory) | summer_likely | 2026-11-23 | yes | check | 2026-11-13 | [open](https://www.ing.jobs/en/job/amsterdam/internship-corporate-finance-fig-m-and-a-fi-advisory/3121/46627262272) |
 | P1 | ratemyplacement | Development Engineer Placement 2027 Cummins Deadline: 23rd November 2026 Placement (10 Mon | unknown | 2026-11-23 | yes | check | 2026-11-21 | [open](https://higherin.com/jobs/46456/cummins/development-engineer-placement-2027) |
+| P1 | ratemyplacement | View Job | unknown | 2026-11-30 | yes | check | 2026-11-30 | [open](https://higherin.com/jobs/47535/realise/early-years-educator-level-3-apprenticeship-willows-pre-school-hammersmith-2027) |
 | P1 | Nomura | 2027 - Investment Banking - Client Financing Solutions - Summer Internship | summer | 2026-12-01 | yes | eligible | 2026-09-21 | [open](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-598163/xf-1181ef381c7b/candidate/so/pm/1/pl/1/opp/1426-2027-Investment-Banking-Client-Financing-Solutions-Summer-Internship-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
+| P1 | targetjobs | Environmental Summer Placement | summer | 2026-12-03 | yes | check | 2026-11-30 | [open](https://careers.atkinsrealis.com/en/jobs/environmental-summer-placement-pl-180?utm_source=targetjobsboard&utm_medium=targetjobs+&utm_campaign=+targetjobsboard) |
 | P1 | trackr-summer | Summer Associate 2027 | summer | 2027-01-03 | yes | eligible | 2026-09-20 | [open](https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/user-566977/xf-ca8ef72fc76e/candidate/so/pm/1/pl/1/opp/4121-London-Office-Summer-Associate-2027/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P1 | trackr-spring | Commercial Internship Week 2027 (North) | summer_likely | 2027-01-15 | yes | check | 2026-11-05 | [open](https://pg.wd5.myworkdayjobs.com/en-GB/1000/job/Harrogate/Commercial-Internship-Week-2027--North--Event_R000162326?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P1 | trackr-summer | Assessed Internship Programme 2027 | summer_likely | 2027-01-31 | yes | check | 2026-09-19 | [open](https://shell.wd3.myworkdayjobs.com/en-GB/ShellCareers/job/London---Shell-Centre/Shell-Assessed-Internship-Programme-2027---United-Kingdom_R205154?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=APPLICANT_SOURCE_NewChannel) |
@@ -155,6 +157,9 @@
 | P1 | HSBC | Retail Banking - Internship (opens in new window) | summer_likely | ? | yes | check | 2026-11-03 | [open](https://apply.careers.hsbc.com/emergingtalent/job/Birmingham-Retail-Banking-Internship-B1-1HQ/1373615257/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
 | P1 | HSBC | Corporate and Institutional Banking - Spring Insight Programme (opens in new window) | spring | ? | yes | check | 2026-11-05 | [open](https://apply.careers.hsbc.com/emergingtalent/job/London-Corporate-and-Institutional-Banking-Spring-Insight-Programme-E14-5HQ/1376330157/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
 | P1 | HSBC | Transaction Banking - Global Payments Solutions - Graduate (opens in new window) | unknown | ? | yes | check | 2026-11-10 | [open](https://apply.careers.hsbc.com/emergingtalent/job/London-Transaction-Banking-Global-Payments-Solutions-Graduate-E14-5HQ/1376821857/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
+| P1 | HSBC | Relationship Management - Commercial Banking - Internship (opens in new window) | summer_likely | ? | yes | check | 2026-11-30 | [open](https://apply.careers.hsbc.com/emergingtalent/job/Central-Relationship-Management-Commercial-Banking-Internship-Hong/1371079357/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
+| P1 | HSBC | Relationship Management - Retail Banking and Wealth - Internship (opens in new window) | summer_likely | ? | yes | check | 2026-11-30 | [open](https://apply.careers.hsbc.com/emergingtalent/job/Central-Relationship-Management-Retail-Banking-and-Wealth-Internship-Hong/1371076757/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
+| P1 | HSBC | Transaction Banking - Global Payments Solutions - Internship (opens in new window) | summer_likely | ? | yes | check | 2026-11-30 | [open](https://apply.careers.hsbc.com/emergingtalent/job/Central-Transaction-Banking-Global-Payments-Solutions-Internship-Hong/1371076557/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
 | P1 | Hasbro | 2027 Summer Internships - Finance | summer | ? | yes | check | 2026-11-05 | [open](https://job-boards.greenhouse.io/hasbro/jobs/4476505009?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr) |
 | P1 | Hasbro | 2027 Summer Internships - Commercial | summer | ? | yes | check | 2026-11-05 | [open](https://job-boards.greenhouse.io/hasbro/jobs/4479105009?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr) |
 | P1 | Hymans Robertson | Actuarial Consulting & Analytics: Summer Internship Programme | summer | ? | yes | check | 2026-10-01 | [open](https://hymans.current-vacancies.com/Jobs/Advert/4335929?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&cid=2054&t=Actuarial-Consulting-And-Analytics--Summer-Internship-Programme) |
@@ -229,10 +234,12 @@
 | P2 | targetjobs | Graduate Management Trainee – Marketing (London) | unknown | 2026-11-20 |  | check | 2026-11-04 | [open](https://careers.loreal.com/en/job/london/graduate-management-trainee-marketing-london/3456/46477777408) |
 | P2 | targetjobs | Graduate Management Trainee – Supply Chain (London) | unknown | 2026-11-20 |  | check | 2026-11-07 | [open](https://careers.loreal.com/en/job/london/graduate-management-trainee-supply-chain-london/3456/46458004736) |
 | P2 | targetjobs | ETF Sales Support Trainee | unknown | 2026-11-30 |  | check | 2026-11-08 | [open](https://www.investment2020.org.uk/latest-jobs/etf-sales-support-trainee-2/) |
+| P2 | Monzo | Senior Director, Commercial Operations | unknown | 2026-12-11 |  | check | 2026-11-30 | [open](https://job-boards.greenhouse.io/monzo/jobs/8213285) |
 | P3 | trackr-summer | Deutsche Bank | unknown | 2026-10-30 |  | check | 2026-09-19 | [open](https://app.the-trackr.com/company/deutsche-bank) |
 | P3 | J.P. Morgan | 2027 Global Investment Banking Analyst Program - Summer Internship | summer | 2026-11-01 |  | eligible | 2026-09-21 | [open](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775710/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr) |
 | P3 | HSBC | Skip to Primary navigation | unknown | 2026-11-30 |  | check | 2026-09-19 | [open](https://www.hsbc.com/careers/students-and-graduates/find-a-programme#goToNavigation) |
 | P3 | targetjobs | Risk & Compliance Graduate (London) | unknown | 2026-12-31 |  | check | 2026-11-14 | [open](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Risk---Compliance-Graduate--London-_R20815) |
+| P3 | targetjobs | Technology Data Graduate (London) | unknown | 2026-12-31 |  | check | 2026-11-30 | [open](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Technology-Data-Graduate--London-_R20950) |
 | P3 | targetjobs | Summer Programme - 2027 | summer | 2027-01-03 |  | check | 2026-11-08 | [open](https://apply.candidats.io/d564efe1-6c31-460d-b9ca-3f29ee11ab2a) |
 | P3 | trackr-summer | Junior Consultant Summer Internship 2027 | summer | 2027-01-04 |  | eligible | 2026-09-28 | [open](https://jobs.smartrecruiters.com/RolandBerger/744000152107209-junior-consultant-summer-internship-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&trid=Trackr&dcr_ci=Trackr) |
 | P3 | trackr-summer | 2027 Investment Internship Programme | summer_likely | 2027-01-08 |  | check | 2026-11-21 | [open](https://clientsites.sanctuarygraduates.co.uk/sjp2026/roles/620916?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
@@ -243,6 +250,7 @@
 | P3 | targetjobs | Japan - Teaching English as a Foreign Language | unknown | 2027-06-30 |  | check | 2026-09-24 | [open](https://www.travelgrad.com/japan-tefl) |
 | P3 | Amundi | Our Student Experience | unknown | ? |  | check | 2026-09-22 | [open](https://www.amundi.com/our-student-experience-amundi) |
 | P3 | Amundi | Explore all our Insights | unknown | ? |  | check | 2026-09-22 | [open](https://www.amundi.com/news) |
+| P3 | Amundi | 2027 Global Investment Outlook: The Price of Power | unknown | ? |  | check | 2026-11-30 | [open](https://www.amundi.com/article/2027-global-investment-outlook-price-power) |
 | P3 | Aon | Early Careers | unknown | ? |  | check | 2026-09-20 | [open](https://www.aon.com/careers/early-careers) |
 | P3 | Aon | Find out more | unknown | ? |  | check | 2026-09-20 | [open](https://www.aon.com/careers/early-careers/uk/workinsight) |
 | P3 | Aon | Learn more about MyPlus Students' Club External site | unknown | ? |  | check | 2026-09-20 | [open](https://myplusstudentsclub.com/) |
@@ -260,6 +268,7 @@
 | P3 | Apollo | Expanding Opportunity | unknown | ? |  | check | 2026-11-07 | [open](https://www.apollo.com/insights-news/insights/2025/10/why-apollo-actively-encourages-non-profit-leadership) |
 | P3 | Apollo | Expanding Opportunity | unknown | ? |  | check | 2026-11-07 | [open](https://www.apollo.com/insights-news/insights/2024/11/the-inaugural-apollo-opportunity-foundation-summit) |
 | P3 | Apollo | Expanding Opportunity | unknown | ? |  | check | 2026-11-10 | [open](https://www.apollo.com/insights-news/insights/2026/11/from-purpose-to-placement-apollo-s-board-service-milestone) |
+| P3 | Apollo | Expanding Opportunity | unknown | ? |  | check | 2026-11-30 | [open](https://www.apollo.com/insights-news/insights/2026/11/creating-value-in-a-changing-world) |
 | P3 | Ardian | Follow Ardian on Jobs on LinkedIn | unknown | ? |  | check | 2026-09-19 | [open](https://www.linkedin.com/showcase/jobs-&-internships/ ) |
 | P3 | Ardian | News & Insights | unknown | ? |  | check | 2026-09-19 | [open](https://www.ardian.com/news-insights) |
 | P3 | Ardian | ARTICLES | unknown | ? |  | check | 2026-09-19 | [open](https://www.ardian.com/news-insights/articles) |
@@ -324,6 +333,7 @@
 | P3 | Cinven | Read more → | unknown | ? |  | check | 2026-11-03 | [open](https://www.cinven.com/news-insights/cinven-to-acquire-theramex/) |
 | P3 | Cinven | Read more → | unknown | ? |  | check | 2026-11-07 | [open](https://www.cinven.com/news-insights/cinven-agrees-to-the-sale-of-restaurant-brands-europe/) |
 | P3 | Cinven | Read more → | unknown | ? |  | check | 2026-11-12 | [open](https://www.cinven.com/news-insights/executing-excellence-learning-the-craft-three-associates-on-their-first-years-at-cinven/) |
+| P3 | Cinven | Read more → | unknown | ? |  | check | 2026-11-30 | [open](https://www.cinven.com/news-insights/how-thinkcell-is-setting-the-standard-for-ai-powered-business-communication/) |
 | P3 | Citi | Services, Summer Analyst, 2027 | summer | ? |  | check | 2026-09-21 | [open](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Services---Summer-Analyst--UK---London--2027_26995475?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | Citi | Commercial Banking, Summer Analyst, 2027 | summer | ? |  | check | 2026-09-21 | [open](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Banking--Commercial-Banking--Summer-Analyst--London---United-Kingdom-2027_26993448/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | Citi | Investment Banking - CEE, Summer Analyst, 2027 | summer | ? |  | check | 2026-10-26 | [open](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Banking--Investment-Banking--CEE--Greece---Cyprus--Summer-Analyst--London--United-Kingdom-2027_261002673?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
@@ -484,6 +494,8 @@
 | P3 | ING | Data Analyst in Risk Reporting | unknown | ? |  | check | 2026-10-26 | [open](https://www.ing.jobs/en/job/warsaw/data-analyst-in-risk-reporting/3121/46362822912) |
 | P3 | ING | Internship Human Resources Business Partners | summer_likely | ? |  | check | 2026-10-28 | [open](https://www.ing.jobs/en/job/amsterdam/internship-human-resources-business-partners/3121/46421137728) |
 | P3 | ING | Business Analyst PSS SEPA Direct Debit @ING Hubs Romania | unknown | ? |  | check | 2026-11-07 | [open](https://www.ing.jobs/en/job/bucharest/business-analyst-pss-sepa-direct-debit-ing-hubs-romania/3121/46684277376) |
+| P3 | ING | Internship Risk Culture & Behavioural Risk-2 | summer_likely | ? |  | check | 2026-11-30 | [open](https://www.ing.jobs/en/job/amsterdam/internship-risk-culture-and-behavioural-risk-2/3121/47377049664) |
+| P3 | ING | Internship Risk Culture & Behavioural Risk | summer_likely | ? |  | check | 2026-11-30 | [open](https://www.ing.jobs/en/job/amsterdam/internship-risk-culture-and-behavioural-risk/3121/47377049536) |
 | P3 | Insight Investment | Skip to main content | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/careers/#main-content) |
 | P3 | Insight Investment | Corporate | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/corporate/) |
 | P3 | Insight Investment | United Kingdom | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/uk/) |
@@ -590,15 +602,3 @@
 | P3 | M&G | Link to Group media contacts page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/group-media-contacts) |
 | P3 | M&G | Link to Press release archive page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/press-release-archive) |
 | P3 | M&G | Link to Early careers page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/careers/routes-into-mandg/early-careers) |
-| P3 | M&G | Link to Graduate opportunities page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/careers/routes-into-mandg/graduate-opportunities) |
-| P3 | M&G | Link to Internships page | summer_likely | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/careers/routes-into-mandg/internships) |
-| P3 | M&G | View page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/press-releases/2026/03-09-2026) |
-| P3 | M&G | Read more | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/views-and-insights/2026/mg-half-year-results-2026-five-key-questions) |
-| P3 | M&G | View press release | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/press-releases/2026/17-09-2026) |
-| P3 | M&G | View press release | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/press-releases/2026/15-09-2026) |
-| P3 | M&G | View press release | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/press-releases/2026/14-09-2026-am) |
-| P3 | M&G | View press release | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/press-releases/2026/10-09-2026) |
-| P3 | M&G | View press release | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/press-releases/2026/08-09-2026) |
-| P3 | M&G | View press release | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/press-releases/2026/08-09-2026-am) |
-| P3 | M&G | View press release | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/press-releases/2026/07-09-2026) |
-| P3 | M&G | Read more | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/views-and-insights/2026/broadcast-interviews-put-m-and-g-s-momentum-and-growth-in-the-spotlight) |
