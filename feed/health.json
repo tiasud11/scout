@@ -1,8 +1,8 @@
 {
- "run": "2026-11-30 21:03",
+ "run": "2026-12-01 09:22",
  "haiku": false,
- "opened": 52,
- "new": 36,
+ "opened": 21,
+ "new": 7,
  "sources": [
   {
    "source": "hsbc",
@@ -18,7 +18,7 @@
   {
    "source": "ing",
    "ok": true,
-   "items": 22
+   "items": 18
   },
   {
    "source": "natixis",
@@ -303,7 +303,7 @@
   {
    "source": "fti",
    "ok": true,
-   "items": 33
+   "items": 13
   },
   {
    "source": "frontier-economics",
@@ -333,7 +333,7 @@
   {
    "source": "wise",
    "ok": true,
-   "items": 25
+   "items": 22
   },
   {
    "source": "beazley",
@@ -380,7 +380,7 @@
   {
    "source": "gocardless",
    "ok": true,
-   "items": 23
+   "items": 22
   },
   {
    "source": "trackr-summer",
@@ -390,7 +390,7 @@
   {
    "source": "trackr-spring",
    "ok": true,
-   "items": 161
+   "items": 163
   },
   {
    "source": "brightnetwork-finance",
@@ -406,7 +406,7 @@
   {
    "source": "ratemyplacement",
    "ok": true,
-   "items": 367
+   "items": 396
   },
   {
    "source": "targetjobs",

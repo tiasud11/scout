@@ -1,4 +1,4 @@
-# Scout feed, last run 2026-11-30 21:03 UK
+# Scout feed, last run 2026-12-01 09:22 UK
 
 | Pri | Firm | Role | Type | Deadline | Rolling | Status | Found | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -92,6 +92,11 @@
 | P1 | ratemyplacement | Development Engineer Placement 2027 Cummins Deadline: 23rd November 2026 Placement (10 Mon | unknown | 2026-11-23 | yes | check | 2026-11-21 | [open](https://higherin.com/jobs/46456/cummins/development-engineer-placement-2027) |
 | P1 | ratemyplacement | View Job | unknown | 2026-11-30 | yes | check | 2026-11-30 | [open](https://higherin.com/jobs/47535/realise/early-years-educator-level-3-apprenticeship-willows-pre-school-hammersmith-2027) |
 | P1 | Nomura | 2027 - Investment Banking - Client Financing Solutions - Summer Internship | summer | 2026-12-01 | yes | eligible | 2026-09-21 | [open](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-598163/xf-1181ef381c7b/candidate/so/pm/1/pl/1/opp/1426-2027-Investment-Banking-Client-Financing-Solutions-Summer-Internship-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
+| P1 | ratemyplacement | Networking Placement 2027 Hewlett Packard Enterprise Deadline: 1st December 2026 Placement | unknown | 2026-12-01 | yes | check | 2026-12-01 | [open](https://higherin.com/jobs/46970/hewlett-packard-enterprise/networking-placement-2027) |
+| P1 | ratemyplacement | Sales Development Representative Placement 2027 Hewlett Packard Enterprise Deadline: 1st D | unknown | 2026-12-01 | yes | check | 2026-12-01 | [open](https://higherin.com/jobs/46968/hewlett-packard-enterprise/sales-development-representative-placement-2027) |
+| P1 | ratemyplacement | Sales Placement 2027 - Manchester Hewlett Packard Enterprise Deadline: 1st December 2026 P | unknown | 2026-12-01 | yes | check | 2026-12-01 | [open](https://higherin.com/jobs/46969/hewlett-packard-enterprise/sales-placement-2027-manchester) |
+| P1 | ratemyplacement | Business Development Placement 2027 Hewlett Packard Enterprise Deadline: 1st December 2026 | unknown | 2026-12-01 | yes | check | 2026-12-01 | [open](https://higherin.com/jobs/46966/hewlett-packard-enterprise/business-development-placement-2027) |
+| P1 | ratemyplacement | Communications & Programmes Placement 2027 Hewlett Packard Enterprise Deadline: 1st Decemb | unknown | 2026-12-01 | yes | check | 2026-12-01 | [open](https://higherin.com/jobs/46967/hewlett-packard-enterprise/communications-programmes-placement-2027) |
 | P1 | targetjobs | Environmental Summer Placement | summer | 2026-12-03 | yes | check | 2026-11-30 | [open](https://careers.atkinsrealis.com/en/jobs/environmental-summer-placement-pl-180?utm_source=targetjobsboard&utm_medium=targetjobs+&utm_campaign=+targetjobsboard) |
 | P1 | trackr-summer | Summer Associate 2027 | summer | 2027-01-03 | yes | eligible | 2026-09-20 | [open](https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/user-566977/xf-ca8ef72fc76e/candidate/so/pm/1/pl/1/opp/4121-London-Office-Summer-Associate-2027/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P1 | trackr-spring | Commercial Internship Week 2027 (North) | summer_likely | 2027-01-15 | yes | check | 2026-11-05 | [open](https://pg.wd5.myworkdayjobs.com/en-GB/1000/job/Harrogate/Commercial-Internship-Week-2027--North--Event_R000162326?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
@@ -160,6 +165,7 @@
 | P1 | HSBC | Relationship Management - Commercial Banking - Internship (opens in new window) | summer_likely | ? | yes | check | 2026-11-30 | [open](https://apply.careers.hsbc.com/emergingtalent/job/Central-Relationship-Management-Commercial-Banking-Internship-Hong/1371079357/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
 | P1 | HSBC | Relationship Management - Retail Banking and Wealth - Internship (opens in new window) | summer_likely | ? | yes | check | 2026-11-30 | [open](https://apply.careers.hsbc.com/emergingtalent/job/Central-Relationship-Management-Retail-Banking-and-Wealth-Internship-Hong/1371076757/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
 | P1 | HSBC | Transaction Banking - Global Payments Solutions - Internship (opens in new window) | summer_likely | ? | yes | check | 2026-11-30 | [open](https://apply.careers.hsbc.com/emergingtalent/job/Central-Transaction-Banking-Global-Payments-Solutions-Internship-Hong/1371076557/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
+| P1 | HSBC | Global Investment Research - Internship - Internship - USA, New York (opens in new window) | summer_likely | ? | yes | check | 2026-12-01 | [open](https://apply.careers.hsbc.com/emergingtalent/job/New-York-Global-Investment-Research-Internship-Internship-USA%2C-New-York-NY-10001/1378833557/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
 | P1 | Hasbro | 2027 Summer Internships - Finance | summer | ? | yes | check | 2026-11-05 | [open](https://job-boards.greenhouse.io/hasbro/jobs/4476505009?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr) |
 | P1 | Hasbro | 2027 Summer Internships - Commercial | summer | ? | yes | check | 2026-11-05 | [open](https://job-boards.greenhouse.io/hasbro/jobs/4479105009?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr) |
 | P1 | Hymans Robertson | Actuarial Consulting & Analytics: Summer Internship Programme | summer | ? | yes | check | 2026-10-01 | [open](https://hymans.current-vacancies.com/Jobs/Advert/4335929?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&cid=2054&t=Actuarial-Consulting-And-Analytics--Summer-Internship-Programme) |
@@ -596,9 +602,3 @@
 | P3 | M&G | Link to Equity analysts and consensus page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/investors/equity-analysts-coverage) |
 | P3 | M&G | Link to News & insights page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights) |
 | P3 | M&G | Link to Press releases page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/press-releases) |
-| P3 | M&G | Link to Reframing retirement page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/reframing-retirement) |
-| P3 | M&G | Link to M&G Stands For page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/standsfor) |
-| P3 | M&G | Link to Views and insights page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/views-and-insights) |
-| P3 | M&G | Link to Group media contacts page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/group-media-contacts) |
-| P3 | M&G | Link to Press release archive page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/news-and-insights/press-release-archive) |
-| P3 | M&G | Link to Early careers page | unknown | ? |  | check | 2026-09-19 | [open](https://www.mandg.com/careers/routes-into-mandg/early-careers) |
