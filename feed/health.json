@@ -1,8 +1,8 @@
 {
- "run": "2026-12-01 09:22",
+ "run": "2026-12-03 21:05",
  "haiku": false,
- "opened": 21,
- "new": 7,
+ "opened": 53,
+ "new": 29,
  "sources": [
   {
    "source": "hsbc",
@@ -160,7 +160,7 @@
   {
    "source": "brookfield",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "source": "partners-group",
@@ -253,7 +253,7 @@
   {
    "source": "insight-investment",
    "ok": true,
-   "items": 51
+   "items": 52
   },
   {
    "source": "aviva-investors",
@@ -273,7 +273,7 @@
   {
    "source": "pwc",
    "ok": true,
-   "items": 168
+   "items": 57
   },
   {
    "source": "ey",
@@ -303,12 +303,12 @@
   {
    "source": "fti",
    "ok": true,
-   "items": 13
+   "items": 33
   },
   {
    "source": "frontier-economics",
    "ok": true,
-   "items": 21
+   "items": 22
   },
   {
    "source": "oxera",
@@ -333,7 +333,7 @@
   {
    "source": "wise",
    "ok": true,
-   "items": 22
+   "items": 19
   },
   {
    "source": "beazley",
@@ -360,7 +360,7 @@
   {
    "source": "monzo",
    "ok": true,
-   "items": 59
+   "items": 66
   },
   {
    "source": "starling",
@@ -380,17 +380,17 @@
   {
    "source": "gocardless",
    "ok": true,
-   "items": 22
+   "items": 21
   },
   {
    "source": "trackr-summer",
    "ok": true,
-   "items": 603
+   "items": 610
   },
   {
    "source": "trackr-spring",
    "ok": true,
-   "items": 163
+   "items": 164
   },
   {
    "source": "brightnetwork-finance",
@@ -406,12 +406,12 @@
   {
    "source": "ratemyplacement",
    "ok": true,
-   "items": 396
+   "items": 392
   },
   {
    "source": "targetjobs",
    "ok": true,
-   "items": 57
+   "items": 58
   },
   {
    "source": "jointheintake",
