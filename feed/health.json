@@ -1,8 +1,8 @@
 {
- "run": "2026-12-03 21:05",
+ "run": "2026-12-14 09:28",
  "haiku": false,
- "opened": 53,
- "new": 29,
+ "opened": 80,
+ "new": 64,
  "sources": [
   {
    "source": "hsbc",
@@ -98,13 +98,12 @@
   {
    "source": "carlyle",
    "ok": true,
-   "items": 0,
-   "warn": "zero items, selector or URL may have changed"
+   "items": 6
   },
   {
    "source": "mandg",
    "ok": true,
-   "items": 89
+   "items": 90
   },
   {
    "source": "lgim",
@@ -119,7 +118,7 @@
   {
    "source": "man-group",
    "ok": true,
-   "items": 3
+   "items": 5
   },
   {
    "source": "cinven",
@@ -215,7 +214,8 @@
   {
    "source": "abrdn",
    "ok": true,
-   "items": 1
+   "items": 0,
+   "warn": "zero items, selector or URL may have changed"
   },
   {
    "source": "invesco",
@@ -253,7 +253,7 @@
   {
    "source": "insight-investment",
    "ok": true,
-   "items": 52
+   "items": 49
   },
   {
    "source": "aviva-investors",
@@ -273,7 +273,7 @@
   {
    "source": "pwc",
    "ok": true,
-   "items": 57
+   "items": 167
   },
   {
    "source": "ey",
@@ -298,7 +298,7 @@
   {
    "source": "oliver-wyman",
    "ok": true,
-   "items": 64
+   "items": 16
   },
   {
    "source": "fti",
@@ -333,13 +333,12 @@
   {
    "source": "wise",
    "ok": true,
-   "items": 19
+   "items": 22
   },
   {
    "source": "beazley",
    "ok": true,
-   "items": 0,
-   "warn": "zero items, selector or URL may have changed"
+   "items": 3
   },
   {
    "source": "aviva",
@@ -360,7 +359,7 @@
   {
    "source": "monzo",
    "ok": true,
-   "items": 66
+   "items": 65
   },
   {
    "source": "starling",
@@ -370,7 +369,7 @@
   {
    "source": "klarna",
    "ok": true,
-   "items": 12
+   "items": 16
   },
   {
    "source": "checkout",
@@ -380,17 +379,17 @@
   {
    "source": "gocardless",
    "ok": true,
-   "items": 21
+   "items": 28
   },
   {
    "source": "trackr-summer",
    "ok": true,
-   "items": 610
+   "items": 624
   },
   {
    "source": "trackr-spring",
    "ok": true,
-   "items": 164
+   "items": 172
   },
   {
    "source": "brightnetwork-finance",
@@ -406,7 +405,7 @@
   {
    "source": "ratemyplacement",
    "ok": true,
-   "items": 392
+   "items": 399
   },
   {
    "source": "targetjobs",
