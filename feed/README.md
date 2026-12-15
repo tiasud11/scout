@@ -1,4 +1,4 @@
-# Scout feed, last run 2026-12-14 09:28 UK
+# Scout feed, last run 2026-12-15 15:05 UK
 
 | Pri | Firm | Role | Type | Deadline | Rolling | Status | Found | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -117,9 +117,15 @@
 | P1 | ratemyplacement | Content Planning & Acquisitions Placement 2027 NBCUniversal Deadline: 14th December 2026 S | unknown | 2026-12-14 | yes | check | 2026-12-14 | [open](https://higherin.com/jobs/45815/nbcuniversal/content-planning-acquisitions-placement-2027) |
 | P1 | ratemyplacement | Product Management UX Placement (Hayu) 2027 NBCUniversal Deadline: 14th December 2026 Star | unknown | 2026-12-14 | yes | check | 2026-12-14 | [open](https://higherin.com/jobs/45914/nbcuniversal/product-management-ux-placement-hayu-2027) |
 | P1 | trackr-spring | Opening Doors to Property | unknown | 2026-12-14 |  | check | 2026-12-14 | [open](https://knightfrankearlycareers.com/jobs/opening-doors-to-property/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
+| P1 | ratemyplacement | Test Cell Operations Placement 2027 - Darlington Cummins Deadline: 17th December 2026 Plac | unknown | 2026-12-17 | yes | check | 2026-12-15 | [open](https://higherin.com/jobs/47407/cummins/test-cell-operations-placement-2027-darlington) |
+| P1 | ratemyplacement | IT Networks Placement 2027 - Darlington Cummins Deadline: 17th December 2026 Placement (10 | unknown | 2026-12-17 | yes | check | 2026-12-15 | [open](https://higherin.com/jobs/47404/cummins/it-networks-placement-2027-darlington) |
 | P1 | Monzo | Change Partner | unknown | 2026-12-18 |  | check | 2026-12-14 | [open](https://job-boards.greenhouse.io/monzo/jobs/8468562) |
 | P1 | Monzo | Change Partner, FTC | unknown | 2026-12-18 |  | check | 2026-12-14 | [open](https://job-boards.greenhouse.io/monzo/jobs/8468515) |
 | P1 | Monzo | Process & Continuous Improvement Partner | unknown | 2026-12-18 |  | check | 2026-12-14 | [open](https://job-boards.greenhouse.io/monzo/jobs/8468465) |
+| P1 | ratemyplacement | Tax Internship - Edinburgh - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-0 | summer_likely | 2026-12-18 | yes | check | 2026-12-15 | [open](https://higherin.com/jobs/47660/rsm/tax-internship-edinburgh-june-2027) |
+| P1 | ratemyplacement | Tax Internship - Hull - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-06-21  | summer_likely | 2026-12-18 | yes | check | 2026-12-15 | [open](https://higherin.com/jobs/47658/rsm/tax-internship-hull-june-2027) |
+| P1 | ratemyplacement | Audit Internship - Newcastle - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027 | summer_likely | 2026-12-18 | yes | check | 2026-12-15 | [open](https://higherin.com/jobs/47640/rsm/audit-internship-newcastle-june-2027) |
+| P1 | ratemyplacement | Tax Internship - Leicester - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-0 | summer_likely | 2026-12-18 | yes | check | 2026-12-15 | [open](https://higherin.com/jobs/47652/rsm/tax-internship-leicester-june-2027) |
 | P1 | trackr-summer | Summer Associate 2027 | summer | 2027-01-03 | yes | eligible | 2026-09-20 | [open](https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/user-566977/xf-ca8ef72fc76e/candidate/so/pm/1/pl/1/opp/4121-London-Office-Summer-Associate-2027/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P1 | trackr-spring | Commercial Internship Week 2027 (North) | summer_likely | 2027-01-15 | yes | check | 2026-11-05 | [open](https://pg.wd5.myworkdayjobs.com/en-GB/1000/job/Harrogate/Commercial-Internship-Week-2027--North--Event_R000162326?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P1 | trackr-summer | Assessed Internship Programme 2027 | summer_likely | 2027-01-31 | yes | check | 2026-09-19 | [open](https://shell.wd3.myworkdayjobs.com/en-GB/ShellCareers/job/London---Shell-Centre/Shell-Assessed-Internship-Programme-2027---United-Kingdom_R205154?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=APPLICANT_SOURCE_NewChannel) |
@@ -257,6 +263,7 @@
 | P1 | trackr-summer | 2027 Summer Intern, Corporate Finance | summer | ? | yes | eligible | 2026-09-29 | [open](https://longspur.com/graduate-careers-at-longspur-capital/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P1 | trackr-summer | Associate Consultant Summer Internship 2027 | summer | ? | yes | eligible | 2026-10-05 | [open](https://careers.occstrategy.com/vacancies/392/associate-consultant-summer-internship-2027-london-office.html?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P1 | trackr-summer | 2027 Summer Internship | summer | ? | yes | eligible | 2026-10-05 | [open](https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-Global-Capital-Markets-Summer-Internship-ENG/606718117/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
+| P1 | trackr-summer | Summer Intern | Competition Practice | summer | ? | yes | eligible | 2026-12-15 | [open](https://fticonsulting.wd108.myworkdayjobs.com/en-US/CompassLexeconCareers/job/Summer-Intern---Competition-Practice---London_JR261342?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P2 | trackr-summer | LionTree | unknown | 2026-09-30 |  | check | 2026-09-19 | [open](https://app.the-trackr.com/company/liontree) |
 | P2 | trackr-summer | Perella Weinberg Partners | unknown | 2026-10-01 |  | check | 2026-09-19 | [open](https://app.the-trackr.com/company/perella-weinberg-partners) |
 | P2 | trackr-summer | PJT Partners | unknown | 2026-10-04 |  | check | 2026-09-19 | [open](https://app.the-trackr.com/company/pjt-partners) |
@@ -274,6 +281,7 @@
 | P2 | targetjobs | ETF Sales Support Trainee | unknown | 2026-11-30 |  | check | 2026-11-08 | [open](https://www.investment2020.org.uk/latest-jobs/etf-sales-support-trainee-2/) |
 | P2 | Monzo | Senior Director, Commercial Operations | unknown | 2026-12-11 |  | check | 2026-11-30 | [open](https://job-boards.greenhouse.io/monzo/jobs/8213285) |
 | P2 | targetjobs | Quantity Surveying Placement - London (July 2027 Start) | unknown | 2026-12-24 |  | check | 2026-12-03 | [open](https://jll.wd1.myworkdayjobs.com/en-GB/jllcareers/job/Quantity-Surveying-Placement---London--July-2027-Start-_REQ535055?locationCountry=29247e57dbaf46fb855b224e03170bc7?source=APPLICANT_SOURCE-3-1927) |
+| P2 | trackr-summer | Summer 2027 Consulting Intern Programme | summer | 2026-12-31 |  | check | 2026-12-15 | [open](https://apply.workable.com/control-risks-6/j/F459106615/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P2 | trackr-summer | Investment Management Internship, Summer 2027 | summer | 2027-01-10 |  | eligible | 2026-12-14 | [open](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/IMG-Internship_184496?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | trackr-summer | Deutsche Bank | unknown | 2026-10-30 |  | check | 2026-09-19 | [open](https://app.the-trackr.com/company/deutsche-bank) |
 | P3 | J.P. Morgan | 2027 Global Investment Banking Analyst Program - Summer Internship | summer | 2026-11-01 |  | eligible | 2026-09-21 | [open](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775710/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr) |
@@ -286,7 +294,9 @@
 | P3 | trackr-summer | Summer Internship Program 2027 | summer | 2027-01-15 |  | check | 2026-11-03 | [open](https://www.stjadvisors.com/careers?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P3 | trackr-summer | Economic Research Summer Intern | summer | 2027-01-17 |  | eligible | 2026-10-29 | [open](https://app.beapplied.com/apply/modykqbj4m?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P3 | trackr-summer | 2027 Summer Internship Programme | summer | 2027-01-17 |  | check | 2026-12-14 | [open](https://apptrkr.io/lasalle-investment-management/2027-summer-internship-programme/debt-investments-summer-internship-programme-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
+| P3 | trackr-spring | Discover DRW | unknown | 2027-01-22 |  | check | 2026-12-15 | [open](https://job-boards.greenhouse.io/drweng/jobs/8485009?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr) |
 | P3 | trackr-summer | Shell | unknown | 2027-01-31 |  | check | 2026-09-19 | [open](https://app.the-trackr.com/company/shell) |
+| P3 | targetjobs | Pathfinder 2027 - First Year Insight Programme | spring | 2027-02-04 |  | eligible | 2026-12-15 | [open](https://apply.candidats.io/acc14034-e286-430a-9770-79afb7190b13) |
 | P3 | PwC | Flying Start degree programmes | unknown | 2027-03-12 |  | check | 2026-09-19 | [open](https://www.pwc.co.uk/careers/early-careers/entry-level/flying-start.html?utm_source=uk_rec_uk_rec_empadvocacy&utm_medium=ct1-dm2-sl1&utm_campaign=fy25-at1-dl1-ls11*springcampaigndiscoveropportunities) |
 | P3 | targetjobs | Japan - Teaching English as a Foreign Language | unknown | 2027-06-30 |  | check | 2026-09-24 | [open](https://www.travelgrad.com/japan-tefl) |
 | P3 | Amundi | Our Student Experience | unknown | ? |  | check | 2026-09-22 | [open](https://www.amundi.com/our-student-experience-amundi) |
@@ -478,6 +488,7 @@
 | P3 | GoCardless | Customer Success Manager - Scale | unknown | ? |  | check | 2026-12-14 | [open](https://job-boards.greenhouse.io/gocardless/jobs/8437951) |
 | P3 | GoCardless | Treasury Manager | unknown | ? |  | check | 2026-12-14 | [open](https://job-boards.greenhouse.io/gocardless/jobs/8444321) |
 | P3 | GoCardless | Treasury Manager | unknown | ? |  | check | 2026-12-14 | [open](https://job-boards.greenhouse.io/gocardless/jobs/8473357) |
+| P3 | GoCardless | Customer Success Manager - Strategic | unknown | ? |  | check | 2026-12-15 | [open](https://job-boards.greenhouse.io/gocardless/jobs/8456597) |
 | P3 | HSBC | Consensus, buyback updates, and analyst coverage | unknown | ? |  | check | 2026-09-19 | [open](https://www.hsbc.com/investors/investing-in-hsbc/consensus-buyback-updates-and-analyst-coverage) |
 | P3 | HSBC | Issuance programmes | unknown | ? |  | check | 2026-09-19 | [open](https://www.hsbc.com/investors/fixed-income-investors/issuance-programmes) |
 | P3 | HSBC | Students and graduates | unknown | ? |  | check | 2026-09-19 | [open](https://www.hsbc.com/careers/students-and-graduates) |
@@ -551,6 +562,7 @@
 | P3 | ING | Business Analyst PSS SEPA Direct Debit @ING Hubs Romania | unknown | ? |  | check | 2026-11-07 | [open](https://www.ing.jobs/en/job/bucharest/business-analyst-pss-sepa-direct-debit-ing-hubs-romania/3121/46684277376) |
 | P3 | ING | Internship Risk Culture & Behavioural Risk-2 | summer_likely | ? |  | check | 2026-11-30 | [open](https://www.ing.jobs/en/job/amsterdam/internship-risk-culture-and-behavioural-risk-2/3121/47377049664) |
 | P3 | ING | Internship Risk Culture & Behavioural Risk | summer_likely | ? |  | check | 2026-11-30 | [open](https://www.ing.jobs/en/job/amsterdam/internship-risk-culture-and-behavioural-risk/3121/47377049536) |
+| P3 | ING | Senior Specialist - Data Analyst | unknown | ? |  | check | 2026-12-15 | [open](https://www.ing.jobs/en/job/silesia/senior-specialist-data-analyst/3121/47792745536) |
 | P3 | Insight Investment | Skip to main content | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/careers/#main-content) |
 | P3 | Insight Investment | Corporate | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/corporate/) |
 | P3 | Insight Investment | United Kingdom | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/uk/) |
@@ -590,15 +602,3 @@
 | P3 | JLL | Commercial Surveying Intern (July 2027 Start) | summer_likely | ? |  | check | 2026-12-03 | [open](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Commercial-Surveying-Intern---London--July-2027-Start-_REQ535020?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | JLL | Residential Surveying Intern (July 2027 Start) | summer_likely | ? |  | check | 2026-12-03 | [open](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Residential-Surveying-Intern---London--July-2027-Start-_REQ535012?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | JLL | Quantity Surveying Intern (July 2027 Start) | summer_likely | ? |  | check | 2026-12-03 | [open](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/details/Quantity-Surveying-Intern---Manchester--July-2027-Start-_REQ535031?q=Quantity+Surveying+Intern&jobFamilyGroup=45ddfa36f2261001377c164c6f390000&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
-| P3 | JLL | Capital Markets Intern (July 2027 Start) | summer_likely | ? |  | check | 2026-12-03 | [open](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Capital-Markets-Intern---London--July-2027-Start-_REQ535018?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
-| P3 | Janus Henderson | Skip to content | unknown | ? |  | check | 2026-09-19 | [open](https://www.janushenderson.com/en-gb/careers/students-and-graduates/#content) |
-| P3 | KKR | KKR Global Learn about KKR's approach, solutions, and insights. This site is for clients,  | unknown | ? |  | check | 2026-09-19 | [open](https://www.kkr.com/) |
-| P3 | KKR | Learn more | unknown | ? |  | check | 2026-09-19 | [open](https://www.kkr.com/insights) |
-| P3 | KKR | FEATURED INSIGHT The Total Portfolio Approach: The Dog Has Caught the Bus | unknown | ? |  | check | 2026-09-19 | [open](https://www.kkr.com/insights/total-portfolio-approach-faq) |
-| P3 | KKR | Skip to Menu Toggle Button | unknown | ? |  | check | 2026-09-19 | [open](https://www.kkr.com/careers/students#cmp-header__hamburgerBtn) |
-| P3 | KKR | Student Careers | unknown | ? |  | check | 2026-09-19 | [open](https://www.kkr.com/careers/student-careers) |
-| P3 | KKR | FEATURED INSIGHT 2027 Outlook: From Escalator to Staircase | unknown | ? |  | check | 2026-12-14 | [open](https://www.kkr.com/insights/outlook) |
-| P3 | KPMG | Abilities Talent Insight | unknown | ? |  | check | 2026-09-19 | [open](https://www.kpmgcareers.co.uk/undergraduate/abilities-talent-insight/) |
-| P3 | KPMG | Black Heritage Talent Insight | unknown | ? |  | check | 2026-09-19 | [open](https://www.kpmgcareers.co.uk/undergraduate/black-heritage-talent-insight/) |
-| P3 | KPMG | Social Mobility Talent Insight | unknown | ? |  | check | 2026-09-19 | [open](https://www.kpmgcareers.co.uk/undergraduate/social-mobility-talent-insight/) |
-| P3 | KPMG | Vacation programmes | unknown | ? |  | check | 2026-09-19 | [open](https://www.kpmgcareers.co.uk/undergraduate/vacation-programmes/) |

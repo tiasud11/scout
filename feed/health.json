@@ -1,8 +1,8 @@
 {
- "run": "2026-12-14 09:28",
+ "run": "2026-12-15 15:05",
  "haiku": false,
- "opened": 80,
- "new": 64,
+ "opened": 39,
+ "new": 15,
  "sources": [
   {
    "source": "hsbc",
@@ -18,7 +18,7 @@
   {
    "source": "ing",
    "ok": true,
-   "items": 18
+   "items": 20
   },
   {
    "source": "natixis",
@@ -62,8 +62,7 @@
   {
    "source": "peel-hunt",
    "ok": true,
-   "items": 0,
-   "warn": "zero items, selector or URL may have changed"
+   "items": 10
   },
   {
    "source": "investec",
@@ -98,7 +97,8 @@
   {
    "source": "carlyle",
    "ok": true,
-   "items": 6
+   "items": 0,
+   "warn": "zero items, selector or URL may have changed"
   },
   {
    "source": "mandg",
@@ -159,7 +159,7 @@
   {
    "source": "brookfield",
    "ok": true,
-   "items": 6
+   "items": 10
   },
   {
    "source": "partners-group",
@@ -214,8 +214,7 @@
   {
    "source": "abrdn",
    "ok": true,
-   "items": 0,
-   "warn": "zero items, selector or URL may have changed"
+   "items": 1
   },
   {
    "source": "invesco",
@@ -253,7 +252,7 @@
   {
    "source": "insight-investment",
    "ok": true,
-   "items": 49
+   "items": 51
   },
   {
    "source": "aviva-investors",
@@ -333,12 +332,13 @@
   {
    "source": "wise",
    "ok": true,
-   "items": 22
+   "items": 19
   },
   {
    "source": "beazley",
    "ok": true,
-   "items": 3
+   "items": 0,
+   "warn": "zero items, selector or URL may have changed"
   },
   {
    "source": "aviva",
@@ -359,7 +359,7 @@
   {
    "source": "monzo",
    "ok": true,
-   "items": 65
+   "items": 59
   },
   {
    "source": "starling",
@@ -369,7 +369,7 @@
   {
    "source": "klarna",
    "ok": true,
-   "items": 16
+   "items": 14
   },
   {
    "source": "checkout",
@@ -379,17 +379,17 @@
   {
    "source": "gocardless",
    "ok": true,
-   "items": 28
+   "items": 27
   },
   {
    "source": "trackr-summer",
    "ok": true,
-   "items": 624
+   "items": 626
   },
   {
    "source": "trackr-spring",
    "ok": true,
-   "items": 172
+   "items": 174
   },
   {
    "source": "brightnetwork-finance",
@@ -405,7 +405,7 @@
   {
    "source": "ratemyplacement",
    "ok": true,
-   "items": 399
+   "items": 393
   },
   {
    "source": "targetjobs",
