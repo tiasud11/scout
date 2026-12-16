@@ -16762,5 +16762,71 @@
   "injection_suspect": false,
   "classified_by": "rules",
   "priority": "P3"
+ },
+ {
+  "id": "742b086c9893de10",
+  "firm": "HSBC",
+  "role_title": "Relationship Management - Corporate and Institutional Banking - Graduate (opens in new window)",
+  "division": "",
+  "location": "",
+  "url": "https://apply.careers.hsbc.com/emergingtalent/job/Kuala-Lumpur-Relationship-Management-Corporate-and-Institutional-Banking-Graduate-Fede-50250/1380281657/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+  "source": "hsbc",
+  "date_posted": null,
+  "date_found": "2026-12-16",
+  "deadline": null,
+  "rolling": true,
+  "type": "unknown",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "graduation window [(2027, 2027)] does not include 2028"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P1"
+ },
+ {
+  "id": "1d8db279a06664e7",
+  "firm": "Brookfield",
+  "role_title": "Commentary Robert O’Leary, Armen Panossian Dec 2026 Credit outlook: Meeting the funding gaps",
+  "division": "",
+  "location": "",
+  "url": "https://www.brookfield.com/index%2Ephp/views-news/insights/2027-credit-investment-outlook",
+  "source": "brookfield",
+  "date_posted": null,
+  "date_found": "2026-12-16",
+  "deadline": null,
+  "rolling": false,
+  "type": "unknown",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "programme year ['2026'] not 2027"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "acfaa4bf60190873",
+  "firm": "Brookfield",
+  "role_title": "Commentary Lowell Baron Dec 2026 Real estate outlook: Opportunity hiding in plain sight",
+  "division": "",
+  "location": "",
+  "url": "https://www.brookfield.com/index%2Ephp/views-news/insights/2027-real-estate-investment-outlook",
+  "source": "brookfield",
+  "date_posted": null,
+  "date_found": "2026-12-16",
+  "deadline": null,
+  "rolling": false,
+  "type": "unknown",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "programme year ['2026'] not 2027"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
  }
 ]

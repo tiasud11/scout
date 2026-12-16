@@ -1,8 +1,8 @@
 {
- "run": "2026-12-15 15:05",
+ "run": "2026-12-16 09:35",
  "haiku": false,
- "opened": 39,
- "new": 15,
+ "opened": 16,
+ "new": 13,
  "sources": [
   {
    "source": "hsbc",
@@ -18,7 +18,7 @@
   {
    "source": "ing",
    "ok": true,
-   "items": 20
+   "items": 22
   },
   {
    "source": "natixis",
@@ -62,7 +62,8 @@
   {
    "source": "peel-hunt",
    "ok": true,
-   "items": 10
+   "items": 0,
+   "warn": "zero items, selector or URL may have changed"
   },
   {
    "source": "investec",
@@ -359,7 +360,7 @@
   {
    "source": "monzo",
    "ok": true,
-   "items": 59
+   "items": 60
   },
   {
    "source": "starling",
