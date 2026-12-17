@@ -1,7 +1,8 @@
-# Scout feed, last run 2026-12-16 09:35 UK
+# Scout feed, last run 2026-12-17 15:08 UK
 
 | Pri | Firm | Role | Type | Deadline | Rolling | Status | Found | Link |
 |---|---|---|---|---|---|---|---|---|
+| HOLD | ING | Internship: AI adoption consultant | summer_likely | ? |  | check | 2026-12-17 | [open](https://www.ing.jobs/en/job/amsterdam/internship-ai-adoption-consultant/3121/47846552064) |
 | HOLD | Oliver Wyman | All Insights | unknown | ? |  | check | 2026-12-14 | [open](https://www.oliverwyman.com/en/insights/) |
 | P1 | Hg Capital | Insights | unknown | 2023-12-22 |  | check | 2026-09-19 | [open](https://hgcapital.com/insights) |
 | P1 | PwC | Do you need immigration authorisation to work in the UK? | unknown | 2025-10-31 |  | check | 2026-09-19 | [open](https://www.pwc.co.uk/careers/early-careers/applying/immigration-authorisation.html?utm_source=uk_rec_uk_rec_empadvocacy&utm_medium=ct1-dm2-sl1&utm_campaign=fy25-at1-dl1-ls11*springcampaigndiscoveropportunities) |
@@ -135,11 +136,17 @@
 | P1 | ratemyplacement | Audit Internship - Glasgow - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-0 | summer_likely | 2026-12-18 | yes | check | 2026-12-16 | [open](https://higherin.com/jobs/47651/rsm/audit-internship-glasgow-june-2027) |
 | P1 | ratemyplacement | Tax Internship - Reading - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-06- | summer_likely | 2026-12-18 | yes | check | 2026-12-16 | [open](https://higherin.com/jobs/47634/rsm/tax-internship-reading-june-2027) |
 | P1 | ratemyplacement | Tax Internship - Stoke - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-06-21 | summer_likely | 2026-12-18 | yes | check | 2026-12-16 | [open](https://higherin.com/jobs/47642/rsm/tax-internship-stoke-june-2027) |
+| P1 | ratemyplacement | Tax Internship - Bristol - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-06- | summer_likely | 2026-12-18 | yes | check | 2026-12-17 | [open](https://higherin.com/jobs/47646/rsm/tax-internship-bristol-june-2027) |
+| P1 | ratemyplacement | Audit Internship - Guildford - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027 | summer_likely | 2026-12-18 | yes | check | 2026-12-17 | [open](https://higherin.com/jobs/47648/rsm/audit-internship-guildford-june-2027) |
+| P1 | ratemyplacement | Tax Internship - Milton Keynes - June 2027 RSM Deadline: 18th December 2026 Start Date: 20 | summer_likely | 2026-12-18 | yes | check | 2026-12-17 | [open](https://higherin.com/jobs/47649/rsm/tax-internship-milton-keynes-june-2027) |
+| P1 | ratemyplacement | Audit Internship - Edinburgh - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027 | summer_likely | 2026-12-18 | yes | check | 2026-12-17 | [open](https://higherin.com/jobs/47650/rsm/audit-internship-edinburgh-june-2027) |
+| P1 | ratemyplacement | Audit Internship - Milton Keynes - June 2027 RSM Deadline: 18th December 2026 Start Date:  | summer_likely | 2026-12-18 | yes | check | 2026-12-17 | [open](https://higherin.com/jobs/47653/rsm/audit-internship-milton-keynes-june-2027) |
 | P1 | trackr-summer | Summer Associate 2027 | summer | 2027-01-03 | yes | eligible | 2026-09-20 | [open](https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/user-566977/xf-ca8ef72fc76e/candidate/so/pm/1/pl/1/opp/4121-London-Office-Summer-Associate-2027/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P1 | trackr-spring | Commercial Internship Week 2027 (North) | summer_likely | 2027-01-15 | yes | check | 2026-11-05 | [open](https://pg.wd5.myworkdayjobs.com/en-GB/1000/job/Harrogate/Commercial-Internship-Week-2027--North--Event_R000162326?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P1 | trackr-summer | Assessed Internship Programme 2027 | summer_likely | 2027-01-31 | yes | check | 2026-09-19 | [open](https://shell.wd3.myworkdayjobs.com/en-GB/ShellCareers/job/London---Shell-Centre/Shell-Assessed-Internship-Programme-2027---United-Kingdom_R205154?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=APPLICANT_SOURCE_NewChannel) |
 | P1 | Morgan Stanley | 2027 Spring Insight: Operations (Glasgow) | spring | 2027-03-21 | yes | check | 2026-10-26 | [open](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22398-2027-Spring-Insight-Operations-Glasgow/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P1 | HSBC | HSBC Student Work Placement (opens in new window) | unknown | 2027-04-30 | yes | check | 2026-12-16 | [open](https://apply.careers.hsbc.com/emergingtalent/job/Central-HSBC-Student-Work-Placement-Hong/1380281757/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
+| P1 | HSBC | HSBC Student Work Placement 2027 (opens in new window) | unknown | 2027-04-30 | yes | check | 2026-12-17 | [open](https://apply.careers.hsbc.com/emergingtalent/job/Central-HSBC-Student-Work-Placement-2027-Hong/1380281757/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) |
 | P1 | Aon | Find out more | unknown | ? | yes | check | 2026-09-20 | [open](https://www.aon.com/careers/early-careers/uk/graduates) |
 | P1 | Aon | Find out more | unknown | ? | yes | check | 2026-09-20 | [open](https://www.aon.com/careers/early-careers/uk/internships) |
 | P1 | Charles River Associates | 2027 Policy Consulting Intern - Life Sciences | summer_likely | ? | yes | check | 2026-10-26 | [open](https://job-boards.greenhouse.io/embed/job_app?for=charlesriverassociates&token=8249052&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr) |
@@ -291,6 +298,7 @@
 | P2 | targetjobs | ETF Sales Support Trainee | unknown | 2026-11-30 |  | check | 2026-11-08 | [open](https://www.investment2020.org.uk/latest-jobs/etf-sales-support-trainee-2/) |
 | P2 | Monzo | Senior Director, Commercial Operations | unknown | 2026-12-11 |  | check | 2026-11-30 | [open](https://job-boards.greenhouse.io/monzo/jobs/8213285) |
 | P2 | targetjobs | Quantity Surveying Placement - London (July 2027 Start) | unknown | 2026-12-24 |  | check | 2026-12-03 | [open](https://jll.wd1.myworkdayjobs.com/en-GB/jllcareers/job/Quantity-Surveying-Placement---London--July-2027-Start-_REQ535055?locationCountry=29247e57dbaf46fb855b224e03170bc7?source=APPLICANT_SOURCE-3-1927) |
+| P2 | targetjobs | Compliance & Legal Trainee | unknown | 2026-12-31 |  | check | 2026-12-17 | [open](https://www.investment2020.org.uk/latest-jobs/compliance-legal-trainee/) |
 | P2 | trackr-summer | Summer 2027 Consulting Intern Programme | summer | 2026-12-31 |  | check | 2026-12-15 | [open](https://apply.workable.com/control-risks-6/j/F459106615/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P2 | trackr-summer | Investment Management Internship, Summer 2027 | summer | 2027-01-10 |  | eligible | 2026-12-14 | [open](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/IMG-Internship_184496?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | trackr-summer | Deutsche Bank | unknown | 2026-10-30 |  | check | 2026-09-19 | [open](https://app.the-trackr.com/company/deutsche-bank) |
@@ -377,6 +385,7 @@
 | P3 | Brookfield | Skip to main content | unknown | ? |  | check | 2026-09-19 | [open](https://www.brookfield.com/careers/students-and-graduates#main-content) |
 | P3 | Brookfield | Insights | unknown | ? |  | check | 2026-09-19 | [open](https://www.brookfield.com/views-news/insights) |
 | P3 | Brookfield | Student Programs | unknown | ? |  | check | 2026-09-19 | [open](https://www.brookfield.com/careers/student-programs) |
+| P3 | Brookfield | Image 2027 Investment Outlook In our 2027 Investment Outlook, Brookfield’s investment lead | unknown | ? |  | check | 2026-12-17 | [open](https://www.brookfield.com/2027-investment-outlook) |
 | P3 | CIBC | Investment Banking Summer Intern 2027 | summer | ? |  | eligible | 2026-09-21 | [open](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Investment-Banking-Summer-Intern---14-Week-Summer-Programme---June---September-2027_2619192?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | CIBC | Corporate Banking Summer Intern 2027 | summer | ? |  | eligible | 2026-09-22 | [open](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Corporate-Banking-Summer-Intern---10-Week-Summer-Programme---June---September-2027_2619361-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | CVC Capital Partners | Insights | unknown | ? |  | check | 2026-09-19 | [open](https://www.cvc.com/cvc-private-wealth/insights/) |
@@ -450,6 +459,7 @@
 | P3 | FTI Consulting | 2027 Summer Internship, Tax Advisory | summer | ? |  | check | 2026-10-26 | [open](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/London-United-Kingdom/XMLNAME-2027-Summer-Internship--Tax-Advisory_JR260695?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | FTI Consulting | 2027 Summer Internship, TMT Business Transformation, Corporate Finance | summer | ? |  | check | 2026-10-26 | [open](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/London-United-Kingdom/ET-2027---Summer-Internship--Business-Transformation_JR260642?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | FTI Consulting | 2027 Summer Internship, Economic & Financial Consulting | summer | ? |  | eligible | 2026-10-26 | [open](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/London-United-Kingdom/XMLNAME-2027-Summer-Internship--Economic---Financial-Consulting_JR260723?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
+| P3 | FTI Consulting | FTI Consulting Survey Finds Healthcare and Life Sciences Leaders Optimistic About Company  | unknown | ? |  | check | 2026-12-17 | [open](https://www.fticonsulting.com/about/newsroom/press-releases/fti-consulting-survey-finds-healthcare-and-life-sciences-leaders-optimistic-about-company-performanc) |
 | P3 | Fidelity International | Investment Directing Summer Internship 2027 | summer | ? |  | check | 2026-09-21 | [open](https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/xf-906bc4a6d932/candidate/so/pm/1/pl/1/opp/1410-Investment-Directing-Summer-Internship-2027-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P3 | Fidelity International | Multi Asset Summer Internship 2027 | summer | ? |  | check | 2026-09-21 | [open](https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/xf-906bc4a6d932/candidate/so/pm/1/pl/1/opp/1407-Multi-Asset-Summer-Internship-Programme-2027-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P3 | Frontier Economics | Interns | summer_likely | ? |  | check | 2026-09-20 | [open](https://www.frontier-economics.com/uk/en/careers/interns/) |
@@ -575,6 +585,7 @@
 | P3 | ING | Senior Specialist - Data Analyst | unknown | ? |  | check | 2026-12-15 | [open](https://www.ing.jobs/en/job/silesia/senior-specialist-data-analyst/3121/47792745536) |
 | P3 | ING | Internship ING Global Events & Experiences - Global Communications, Brand and MarCom | summer_likely | ? |  | check | 2026-12-16 | [open](https://www.ing.jobs/en/job/amsterdam/internship-ing-global-events-and-experiences-global-communications-brand-and-marcom/3121/47802569984) |
 | P3 | ING | Cybersecurity Programme Specialist | unknown | ? |  | check | 2026-12-16 | [open](https://www.ing.jobs/en/job/madrid/cybersecurity-programme-specialist/3121/47798313344) |
+| P3 | ING | Intern Blik Vooruit program ING NL | summer_likely | ? |  | check | 2026-12-17 | [open](https://www.ing.jobs/en/job/amsterdam/intern-blik-vooruit-program-ing-nl/3121/47846551872) |
 | P3 | Insight Investment | Skip to main content | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/careers/#main-content) |
 | P3 | Insight Investment | Corporate | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/corporate/) |
 | P3 | Insight Investment | United Kingdom | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/uk/) |
@@ -591,14 +602,3 @@
 | P3 | Insight Investment | Italia | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/italia/) |
 | P3 | Insight Investment | Luxembourg | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/luxembourg/) |
 | P3 | Insight Investment | Netherlands | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/netherlands/) |
-| P3 | Insight Investment | Norway | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/norway/) |
-| P3 | Insight Investment | Österreich | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/osterreich/) |
-| P3 | Insight Investment | Portugal | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/portugal/) |
-| P3 | Insight Investment | Sweden | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/sweden/) |
-| P3 | Insight Investment | Switzerland | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/switzerland/) |
-| P3 | Insight Investment | Insight Investment logo | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/) |
-| P3 | Insight Investment | Terms and conditions | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/terms-and-conditions/) |
-| P3 | Insight Investment | Privacy notice | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/privacy-notice/) |
-| P3 | Insight Investment | Cookie notice | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/cookie-notice/) |
-| P3 | Insight Investment | Sitemap | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/sitemap/) |
-| P3 | Insight Investment | Cookie Policy | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/cookie-policy/) |

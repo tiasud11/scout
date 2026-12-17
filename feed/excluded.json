@@ -16828,5 +16828,137 @@
   "injection_suspect": false,
   "classified_by": "rules",
   "priority": "P3"
+ },
+ {
+  "id": "727a7516bfb059ae",
+  "firm": "Monzo",
+  "role_title": "Compliance Advisory Manager - Investments",
+  "division": "",
+  "location": "Dublin",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8493925",
+  "source": "monzo",
+  "date_posted": "2026-12-17",
+  "date_found": "2026-12-17",
+  "deadline": null,
+  "rolling": false,
+  "type": "unknown",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "location 'Dublin' is not London"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "8d1453d87776e071",
+  "firm": "ratemyplacement",
+  "role_title": "Technical Graduate - Cloud Engineer - Belfast - January 2027 CGI Deadline: 17th December 2026 Graduate Scheme £1,000 joining bonus Belfast",
+  "division": "",
+  "location": "",
+  "url": "https://higherin.com/jobs/45956/cgi/technical-graduate-cloud-engineer-belfast-january-2027",
+  "source": "ratemyplacement",
+  "date_posted": null,
+  "date_found": "2026-12-17",
+  "deadline": null,
+  "rolling": false,
+  "type": "other",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "not an internship or spring week (graduate, placement or experienced)"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "14b0244dfca17db8",
+  "firm": "targetjobs",
+  "role_title": "Engineering Graduate",
+  "division": "",
+  "location": "Ampthill",
+  "url": "https://lockheedmartin.eightfold.ai/careers/job/996478356680",
+  "source": "targetjobs",
+  "date_posted": null,
+  "date_found": "2026-12-17",
+  "deadline": null,
+  "rolling": false,
+  "type": "unknown",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "location 'Ampthill' is not London"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "64b183f03c5c4803",
+  "firm": "targetjobs",
+  "role_title": "Audit Not For Profit Graduate, Birmingham, May 2027",
+  "division": "",
+  "location": "Birmingham",
+  "url": "https://ecrcareers-cooperparry.icims.com/jobs/2539/audit-not-for-profit-graduate%2c-birmingham%2c-may-2027/job",
+  "source": "targetjobs",
+  "date_posted": null,
+  "date_found": "2026-12-17",
+  "deadline": null,
+  "rolling": false,
+  "type": "unknown",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "graduation window [(2027, 2027)] does not include 2028"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "ec513342dc698feb",
+  "firm": "targetjobs",
+  "role_title": "Law Tech and Operations Graduate Programme, London 2027",
+  "division": "",
+  "location": "London",
+  "url": "https://ad.doubleclick.net/ddm/clk/646115359;452286698;z;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755}",
+  "source": "targetjobs",
+  "date_posted": null,
+  "date_found": "2026-12-17",
+  "deadline": null,
+  "rolling": false,
+  "type": "other",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "not an internship or spring week (graduate, placement or experienced)"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "ef5ab8772bdaa4fc",
+  "firm": "targetjobs",
+  "role_title": "Forensic Accounting Graduate, London, September 2027",
+  "division": "",
+  "location": "London",
+  "url": "https://www.azets.com/en-uk/apply-job?jobId=Q2RFK026203F3VBQBLO6879K6-46397&langCode=en_GB&region=uk&sType=GroupGTI",
+  "source": "targetjobs",
+  "date_posted": null,
+  "date_found": "2026-12-17",
+  "deadline": null,
+  "rolling": false,
+  "type": "unknown",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "graduation window [(2027, 2027)] does not include 2028"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
  }
 ]
