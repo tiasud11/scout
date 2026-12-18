@@ -1,4 +1,4 @@
-# Scout feed, last run 2026-12-17 15:08 UK
+# Scout feed, last run 2026-12-18 14:58 UK
 
 | Pri | Firm | Role | Type | Deadline | Rolling | Status | Found | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -141,6 +141,15 @@
 | P1 | ratemyplacement | Tax Internship - Milton Keynes - June 2027 RSM Deadline: 18th December 2026 Start Date: 20 | summer_likely | 2026-12-18 | yes | check | 2026-12-17 | [open](https://higherin.com/jobs/47649/rsm/tax-internship-milton-keynes-june-2027) |
 | P1 | ratemyplacement | Audit Internship - Edinburgh - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027 | summer_likely | 2026-12-18 | yes | check | 2026-12-17 | [open](https://higherin.com/jobs/47650/rsm/audit-internship-edinburgh-june-2027) |
 | P1 | ratemyplacement | Audit Internship - Milton Keynes - June 2027 RSM Deadline: 18th December 2026 Start Date:  | summer_likely | 2026-12-18 | yes | check | 2026-12-17 | [open](https://higherin.com/jobs/47653/rsm/audit-internship-milton-keynes-june-2027) |
+| P1 | ratemyplacement | Audit Internship - Leicester - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47643/rsm/audit-internship-leicester-june-2027) |
+| P1 | ratemyplacement | Audit Internship - Gatwick - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-0 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47645/rsm/audit-internship-gatwick-june-2027) |
+| P1 | ratemyplacement | Audit Internship - Reading - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-0 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47631/rsm/audit-internship-reading-june-2027) |
+| P1 | ratemyplacement | Audit Internship - Bristol - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-0 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47641/rsm/audit-internship-bristol-june-2027) |
+| P1 | ratemyplacement | Audit Internship - Nottingham - June 2027 RSM Deadline: 18th December 2026 Start Date: 202 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47656/rsm/audit-internship-nottingham-june-2027) |
+| P1 | ratemyplacement | Audit Internship - Manchester - June 2027 RSM Deadline: 18th December 2026 Start Date: 202 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47639/rsm/audit-internship-manchester-june-2027) |
+| P1 | ratemyplacement | Audit Internship - Birmingham - June 2027 RSM Deadline: 18th December 2026 Start Date: 202 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47663/rsm/audit-internship-birmingham-june-2027) |
+| P1 | ratemyplacement | Tax Internship - London - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-06-2 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47638/rsm/tax-internship-london-june-2027) |
+| P1 | ratemyplacement | Audit Internship - London - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-06 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47636/rsm/audit-internship-london-june-2027) |
 | P1 | trackr-summer | Summer Associate 2027 | summer | 2027-01-03 | yes | eligible | 2026-09-20 | [open](https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/user-566977/xf-ca8ef72fc76e/candidate/so/pm/1/pl/1/opp/4121-London-Office-Summer-Associate-2027/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P1 | trackr-spring | Commercial Internship Week 2027 (North) | summer_likely | 2027-01-15 | yes | check | 2026-11-05 | [open](https://pg.wd5.myworkdayjobs.com/en-GB/1000/job/Harrogate/Commercial-Internship-Week-2027--North--Event_R000162326?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P1 | trackr-summer | Assessed Internship Programme 2027 | summer_likely | 2027-01-31 | yes | check | 2026-09-19 | [open](https://shell.wd3.myworkdayjobs.com/en-GB/ShellCareers/job/London---Shell-Centre/Shell-Assessed-Internship-Programme-2027---United-Kingdom_R205154?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=APPLICANT_SOURCE_NewChannel) |
@@ -460,6 +469,7 @@
 | P3 | FTI Consulting | 2027 Summer Internship, TMT Business Transformation, Corporate Finance | summer | ? |  | check | 2026-10-26 | [open](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/London-United-Kingdom/ET-2027---Summer-Internship--Business-Transformation_JR260642?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | FTI Consulting | 2027 Summer Internship, Economic & Financial Consulting | summer | ? |  | eligible | 2026-10-26 | [open](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/London-United-Kingdom/XMLNAME-2027-Summer-Internship--Economic---Financial-Consulting_JR260723?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P3 | FTI Consulting | FTI Consulting Survey Finds Healthcare and Life Sciences Leaders Optimistic About Company  | unknown | ? |  | check | 2026-12-17 | [open](https://www.fticonsulting.com/about/newsroom/press-releases/fti-consulting-survey-finds-healthcare-and-life-sciences-leaders-optimistic-about-company-performanc) |
+| P3 | FTI Consulting | FTI Consulting Leads Lexology Index 2027 Restructuring & Insolvency List | unknown | ? |  | check | 2026-12-18 | [open](https://www.fticonsulting.com/about/newsroom/press-releases/fti-consulting-leads-lexology-index-2027-restructuring--insolvency-list) |
 | P3 | Fidelity International | Investment Directing Summer Internship 2027 | summer | ? |  | check | 2026-09-21 | [open](https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/xf-906bc4a6d932/candidate/so/pm/1/pl/1/opp/1410-Investment-Directing-Summer-Internship-2027-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P3 | Fidelity International | Multi Asset Summer Internship 2027 | summer | ? |  | check | 2026-09-21 | [open](https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/xf-906bc4a6d932/candidate/so/pm/1/pl/1/opp/1407-Multi-Asset-Summer-Internship-Programme-2027-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P3 | Frontier Economics | Interns | summer_likely | ? |  | check | 2026-09-20 | [open](https://www.frontier-economics.com/uk/en/careers/interns/) |
@@ -586,19 +596,9 @@
 | P3 | ING | Internship ING Global Events & Experiences - Global Communications, Brand and MarCom | summer_likely | ? |  | check | 2026-12-16 | [open](https://www.ing.jobs/en/job/amsterdam/internship-ing-global-events-and-experiences-global-communications-brand-and-marcom/3121/47802569984) |
 | P3 | ING | Cybersecurity Programme Specialist | unknown | ? |  | check | 2026-12-16 | [open](https://www.ing.jobs/en/job/madrid/cybersecurity-programme-specialist/3121/47798313344) |
 | P3 | ING | Intern Blik Vooruit program ING NL | summer_likely | ? |  | check | 2026-12-17 | [open](https://www.ing.jobs/en/job/amsterdam/intern-blik-vooruit-program-ing-nl/3121/47846551872) |
+| P3 | ING | Business Analyst - Cost Modelling & Charging | unknown | ? |  | check | 2026-12-18 | [open](https://www.ing.jobs/en/job/makati-city/business-analyst-cost-modelling-and-charging/3121/47873530560) |
 | P3 | Insight Investment | Skip to main content | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/careers/#main-content) |
 | P3 | Insight Investment | Corporate | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/corporate/) |
 | P3 | Insight Investment | United Kingdom | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/uk/) |
 | P3 | Insight Investment | United States | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/united-states/) |
 | P3 | Insight Investment | Australia | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/australia/) |
-| P3 | Insight Investment | Belgium | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/belgium/) |
-| P3 | Insight Investment | Canada | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/canada/) |
-| P3 | Insight Investment | Deutschland | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/deutschland/) |
-| P3 | Insight Investment | Denmark | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/denmark/) |
-| P3 | Insight Investment | España | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/espana/) |
-| P3 | Insight Investment | Finland | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/finland/) |
-| P3 | Insight Investment | France | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/france/) |
-| P3 | Insight Investment | Ireland | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/ireland/) |
-| P3 | Insight Investment | Italia | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/italia/) |
-| P3 | Insight Investment | Luxembourg | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/luxembourg/) |
-| P3 | Insight Investment | Netherlands | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/netherlands/) |

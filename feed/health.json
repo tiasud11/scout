@@ -1,13 +1,13 @@
 {
- "run": "2026-12-17 15:08",
+ "run": "2026-12-18 14:58",
  "haiku": false,
- "opened": 31,
- "new": 25,
+ "opened": 30,
+ "new": 19,
  "sources": [
   {
    "source": "hsbc",
    "ok": true,
-   "items": 107
+   "items": 105
   },
   {
    "source": "mufg",
@@ -18,7 +18,7 @@
   {
    "source": "ing",
    "ok": true,
-   "items": 23
+   "items": 20
   },
   {
    "source": "natixis",
@@ -62,8 +62,7 @@
   {
    "source": "peel-hunt",
    "ok": true,
-   "items": 0,
-   "warn": "zero items, selector or URL may have changed"
+   "items": 10
   },
   {
    "source": "investec",
@@ -333,7 +332,7 @@
   {
    "source": "wise",
    "ok": true,
-   "items": 25
+   "items": 22
   },
   {
    "source": "beazley",
@@ -354,13 +353,13 @@
   },
   {
    "source": "gallagher",
-   "ok": true,
-   "items": 14
+   "ok": false,
+   "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
   },
   {
    "source": "monzo",
    "ok": true,
-   "items": 64
+   "items": 62
   },
   {
    "source": "starling",
@@ -380,12 +379,12 @@
   {
    "source": "gocardless",
    "ok": true,
-   "items": 25
+   "items": 26
   },
   {
    "source": "trackr-summer",
    "ok": true,
-   "items": 628
+   "items": 631
   },
   {
    "source": "trackr-spring",
@@ -406,7 +405,7 @@
   {
    "source": "ratemyplacement",
    "ok": true,
-   "items": 397
+   "items": 399
   },
   {
    "source": "targetjobs",
