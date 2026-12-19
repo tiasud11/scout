@@ -1,8 +1,8 @@
 {
- "run": "2026-12-18 14:58",
+ "run": "2026-12-19 15:11",
  "haiku": false,
- "opened": 30,
- "new": 19,
+ "opened": 32,
+ "new": 8,
  "sources": [
   {
    "source": "hsbc",
@@ -18,7 +18,7 @@
   {
    "source": "ing",
    "ok": true,
-   "items": 20
+   "items": 22
   },
   {
    "source": "natixis",
@@ -62,7 +62,8 @@
   {
    "source": "peel-hunt",
    "ok": true,
-   "items": 10
+   "items": 0,
+   "warn": "zero items, selector or URL may have changed"
   },
   {
    "source": "investec",
@@ -252,7 +253,7 @@
   {
    "source": "insight-investment",
    "ok": true,
-   "items": 51
+   "items": 52
   },
   {
    "source": "aviva-investors",
@@ -272,7 +273,7 @@
   {
    "source": "pwc",
    "ok": true,
-   "items": 168
+   "items": 56
   },
   {
    "source": "ey",
@@ -337,8 +338,7 @@
   {
    "source": "beazley",
    "ok": true,
-   "items": 0,
-   "warn": "zero items, selector or URL may have changed"
+   "items": 3
   },
   {
    "source": "aviva",
@@ -353,13 +353,14 @@
   },
   {
    "source": "gallagher",
-   "ok": false,
-   "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
+   "ok": true,
+   "items": 0,
+   "warn": "zero items, selector or URL may have changed"
   },
   {
    "source": "monzo",
    "ok": true,
-   "items": 62
+   "items": 58
   },
   {
    "source": "starling",
@@ -379,12 +380,12 @@
   {
    "source": "gocardless",
    "ok": true,
-   "items": 26
+   "items": 27
   },
   {
    "source": "trackr-summer",
    "ok": true,
-   "items": 631
+   "items": 633
   },
   {
    "source": "trackr-spring",
@@ -405,12 +406,12 @@
   {
    "source": "ratemyplacement",
    "ok": true,
-   "items": 399
+   "items": 401
   },
   {
    "source": "targetjobs",
    "ok": true,
-   "items": 56
+   "items": 59
   },
   {
    "source": "jointheintake",

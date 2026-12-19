@@ -1,4 +1,4 @@
-# Scout feed, last run 2026-12-18 14:58 UK
+# Scout feed, last run 2026-12-19 15:11 UK
 
 | Pri | Firm | Role | Type | Deadline | Rolling | Status | Found | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -150,6 +150,9 @@
 | P1 | ratemyplacement | Audit Internship - Birmingham - June 2027 RSM Deadline: 18th December 2026 Start Date: 202 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47663/rsm/audit-internship-birmingham-june-2027) |
 | P1 | ratemyplacement | Tax Internship - London - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-06-2 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47638/rsm/tax-internship-london-june-2027) |
 | P1 | ratemyplacement | Audit Internship - London - June 2027 RSM Deadline: 18th December 2026 Start Date: 2027-06 | summer_likely | 2026-12-18 | yes | check | 2026-12-18 | [open](https://higherin.com/jobs/47636/rsm/audit-internship-london-june-2027) |
+| P1 | ratemyplacement | Technology Change Analyst Summer Internship Programme 2027 - London Fidelity International | summer | 2026-12-20 | yes | check | 2026-12-19 | [open](https://higherin.com/jobs/46899/fidelity-international/technology-change-analyst-summer-internship-programme-2027-london) |
+| P1 | ratemyplacement | Technology Change Analyst Summer Internship Programme 2027 - London Fidelity International | summer | 2026-12-20 | yes | check | 2026-12-19 | [open](https://higherin.com/jobs/47050/fidelity-international/technology-change-analyst-summer-internship-programme-2027-london) |
+| P1 | ratemyplacement | Sales & Marketing Summer Internship 2027 - London Fidelity International Deadline: 20th De | summer | 2026-12-20 | yes | eligible | 2026-12-19 | [open](https://higherin.com/jobs/47051/fidelity-international/sales-marketing-summer-internship-2027-london) |
 | P1 | trackr-summer | Summer Associate 2027 | summer | 2027-01-03 | yes | eligible | 2026-09-20 | [open](https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/user-566977/xf-ca8ef72fc76e/candidate/so/pm/1/pl/1/opp/4121-London-Office-Summer-Associate-2027/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P1 | trackr-spring | Commercial Internship Week 2027 (North) | summer_likely | 2027-01-15 | yes | check | 2026-11-05 | [open](https://pg.wd5.myworkdayjobs.com/en-GB/1000/job/Harrogate/Commercial-Internship-Week-2027--North--Event_R000162326?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P1 | trackr-summer | Assessed Internship Programme 2027 | summer_likely | 2027-01-31 | yes | check | 2026-09-19 | [open](https://shell.wd3.myworkdayjobs.com/en-GB/ShellCareers/job/London---Shell-Centre/Shell-Assessed-Internship-Programme-2027---United-Kingdom_R205154?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=APPLICANT_SOURCE_NewChannel) |
@@ -597,8 +600,5 @@
 | P3 | ING | Cybersecurity Programme Specialist | unknown | ? |  | check | 2026-12-16 | [open](https://www.ing.jobs/en/job/madrid/cybersecurity-programme-specialist/3121/47798313344) |
 | P3 | ING | Intern Blik Vooruit program ING NL | summer_likely | ? |  | check | 2026-12-17 | [open](https://www.ing.jobs/en/job/amsterdam/intern-blik-vooruit-program-ing-nl/3121/47846551872) |
 | P3 | ING | Business Analyst - Cost Modelling & Charging | unknown | ? |  | check | 2026-12-18 | [open](https://www.ing.jobs/en/job/makati-city/business-analyst-cost-modelling-and-charging/3121/47873530560) |
-| P3 | Insight Investment | Skip to main content | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/careers/#main-content) |
-| P3 | Insight Investment | Corporate | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/corporate/) |
-| P3 | Insight Investment | United Kingdom | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/uk/) |
-| P3 | Insight Investment | United States | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/united-states/) |
-| P3 | Insight Investment | Australia | unknown | ? |  | check | 2026-09-19 | [open](https://www.insightinvestment.com/australia/) |
+| P3 | ING | Intern for Client Services UK team | summer_likely | ? |  | check | 2026-12-19 | [open](https://www.ing.jobs/en/job/slovakia/intern-for-client-services-uk-team/3121/47885142400) |
+| P3 | ING | MSc Internship Financial Markets | Quantitative Analytics | summer_likely | ? |  | check | 2026-12-19 | [open](https://www.ing.jobs/en/job/amsterdam/msc-internship-financial-markets-quantitative-analytics/3121/47885142272) |
