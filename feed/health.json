@@ -1,13 +1,13 @@
 {
- "run": "2026-12-19 15:11",
+ "run": "2026-12-26 14:56",
  "haiku": false,
- "opened": 32,
- "new": 8,
+ "opened": 33,
+ "new": 21,
  "sources": [
   {
    "source": "hsbc",
    "ok": true,
-   "items": 105
+   "items": 101
   },
   {
    "source": "mufg",
@@ -18,7 +18,8 @@
   {
    "source": "ing",
    "ok": true,
-   "items": 22
+   "items": 0,
+   "warn": "zero items, selector or URL may have changed"
   },
   {
    "source": "natixis",
@@ -225,7 +226,7 @@
   {
    "source": "amundi",
    "ok": true,
-   "items": 5
+   "items": 3
   },
   {
    "source": "t-rowe-price",
@@ -253,7 +254,7 @@
   {
    "source": "insight-investment",
    "ok": true,
-   "items": 52
+   "items": 51
   },
   {
    "source": "aviva-investors",
@@ -273,7 +274,7 @@
   {
    "source": "pwc",
    "ok": true,
-   "items": 56
+   "items": 168
   },
   {
    "source": "ey",
@@ -303,7 +304,7 @@
   {
    "source": "fti",
    "ok": true,
-   "items": 35
+   "items": 39
   },
   {
    "source": "frontier-economics",
@@ -318,7 +319,8 @@
   {
    "source": "aon",
    "ok": true,
-   "items": 18
+   "items": 0,
+   "warn": "zero items, selector or URL may have changed"
   },
   {
    "source": "marsh",
@@ -360,7 +362,7 @@
   {
    "source": "monzo",
    "ok": true,
-   "items": 58
+   "items": 63
   },
   {
    "source": "starling",
@@ -370,7 +372,7 @@
   {
    "source": "klarna",
    "ok": true,
-   "items": 14
+   "items": 12
   },
   {
    "source": "checkout",
@@ -385,12 +387,12 @@
   {
    "source": "trackr-summer",
    "ok": true,
-   "items": 633
+   "items": 648
   },
   {
    "source": "trackr-spring",
    "ok": true,
-   "items": 176
+   "items": 180
   },
   {
    "source": "brightnetwork-finance",
@@ -406,7 +408,7 @@
   {
    "source": "ratemyplacement",
    "ok": true,
-   "items": 401
+   "items": 383
   },
   {
    "source": "targetjobs",

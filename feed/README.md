@@ -1,4 +1,4 @@
-# Scout feed, last run 2026-12-19 15:11 UK
+# Scout feed, last run 2026-12-26 14:56 UK
 
 | Pri | Firm | Role | Type | Deadline | Rolling | Status | Found | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -153,6 +153,8 @@
 | P1 | ratemyplacement | Technology Change Analyst Summer Internship Programme 2027 - London Fidelity International | summer | 2026-12-20 | yes | check | 2026-12-19 | [open](https://higherin.com/jobs/46899/fidelity-international/technology-change-analyst-summer-internship-programme-2027-london) |
 | P1 | ratemyplacement | Technology Change Analyst Summer Internship Programme 2027 - London Fidelity International | summer | 2026-12-20 | yes | check | 2026-12-19 | [open](https://higherin.com/jobs/47050/fidelity-international/technology-change-analyst-summer-internship-programme-2027-london) |
 | P1 | ratemyplacement | Sales & Marketing Summer Internship 2027 - London Fidelity International Deadline: 20th De | summer | 2026-12-20 | yes | eligible | 2026-12-19 | [open](https://higherin.com/jobs/47051/fidelity-international/sales-marketing-summer-internship-2027-london) |
+| P1 | ratemyplacement | View Job | unknown | 2026-12-28 | yes | check | 2026-12-26 | [open](https://higherin.com/jobs/48016/airbus/flight-physics-data-science-engineer-placement-125-months-2027) |
+| P1 | ratemyplacement | Marine Project Management & Business Support Placement 2027 Cummins Deadline: 30th Decembe | unknown | 2026-12-30 | yes | check | 2026-12-26 | [open](https://higherin.com/jobs/46338/cummins/marine-project-management-business-support-placement-2027) |
 | P1 | trackr-summer | Summer Associate 2027 | summer | 2027-01-03 | yes | eligible | 2026-09-20 | [open](https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/user-566977/xf-ca8ef72fc76e/candidate/so/pm/1/pl/1/opp/4121-London-Office-Summer-Associate-2027/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P1 | trackr-spring | Commercial Internship Week 2027 (North) | summer_likely | 2027-01-15 | yes | check | 2026-11-05 | [open](https://pg.wd5.myworkdayjobs.com/en-GB/1000/job/Harrogate/Commercial-Internship-Week-2027--North--Event_R000162326?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P1 | trackr-summer | Assessed Internship Programme 2027 | summer_likely | 2027-01-31 | yes | check | 2026-09-19 | [open](https://shell.wd3.myworkdayjobs.com/en-GB/ShellCareers/job/London---Shell-Centre/Shell-Assessed-Internship-Programme-2027---United-Kingdom_R205154?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=APPLICANT_SOURCE_NewChannel) |
@@ -411,6 +413,9 @@
 | P3 | Carlyle | Insights From the PM's Desk | unknown | ? |  | check | 2026-09-19 | [open](https://www.carlyle.com/insights-from-the-pms-desk) |
 | P3 | Carlyle | Insights & Indicators | unknown | ? |  | check | 2026-09-19 | [open](https://insights-and-indicators.castos.com/) |
 | P3 | Ccaventus | 2027 Summer Investment Analyst | summer | ? |  | eligible | 2026-10-09 | [open](https://apply.workable.com/arena-investors-lp/j/642FD77502/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
+| P3 | Centrica | Commercial Analyst Summer Intern | summer | ? |  | check | 2026-12-26 | [open](https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Commercial-Analyst-Summer-Intern_R0093720?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
+| P3 | Centrica | Finance Summer Internship | summer | ? |  | check | 2026-12-26 | [open](https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Finance-Summer-Intern_R0093722?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
+| P3 | Centrica | Business Management Summer Intern | summer | ? |  | check | 2026-12-26 | [open](https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Business-Management-Summer-Intern_R0093721?aid=15162&source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
 | P3 | Charles River Associates | 2027 Summer Intern (Antitrust & Competition Economics Practice) | summer | ? |  | eligible | 2026-10-29 | [open](https://job-boards.greenhouse.io/embed/job_app?for=charlesriverassociates&token=8186451&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr) |
 | P3 | Cinven | News & Insights | unknown | ? |  | check | 2026-09-19 | [open](https://www.cinven.com/news-insights/) |
 | P3 | Cinven | Read more → | unknown | ? |  | check | 2026-09-19 | [open](https://www.cinven.com/news-insights/cinven-closes-second-strategic-fund/) |
@@ -597,8 +602,3 @@
 | P3 | ING | Internship Risk Culture & Behavioural Risk | summer_likely | ? |  | check | 2026-11-30 | [open](https://www.ing.jobs/en/job/amsterdam/internship-risk-culture-and-behavioural-risk/3121/47377049536) |
 | P3 | ING | Senior Specialist - Data Analyst | unknown | ? |  | check | 2026-12-15 | [open](https://www.ing.jobs/en/job/silesia/senior-specialist-data-analyst/3121/47792745536) |
 | P3 | ING | Internship ING Global Events & Experiences - Global Communications, Brand and MarCom | summer_likely | ? |  | check | 2026-12-16 | [open](https://www.ing.jobs/en/job/amsterdam/internship-ing-global-events-and-experiences-global-communications-brand-and-marcom/3121/47802569984) |
-| P3 | ING | Cybersecurity Programme Specialist | unknown | ? |  | check | 2026-12-16 | [open](https://www.ing.jobs/en/job/madrid/cybersecurity-programme-specialist/3121/47798313344) |
-| P3 | ING | Intern Blik Vooruit program ING NL | summer_likely | ? |  | check | 2026-12-17 | [open](https://www.ing.jobs/en/job/amsterdam/intern-blik-vooruit-program-ing-nl/3121/47846551872) |
-| P3 | ING | Business Analyst - Cost Modelling & Charging | unknown | ? |  | check | 2026-12-18 | [open](https://www.ing.jobs/en/job/makati-city/business-analyst-cost-modelling-and-charging/3121/47873530560) |
-| P3 | ING | Intern for Client Services UK team | summer_likely | ? |  | check | 2026-12-19 | [open](https://www.ing.jobs/en/job/slovakia/intern-for-client-services-uk-team/3121/47885142400) |
-| P3 | ING | MSc Internship Financial Markets | Quantitative Analytics | summer_likely | ? |  | check | 2026-12-19 | [open](https://www.ing.jobs/en/job/amsterdam/msc-internship-financial-markets-quantitative-analytics/3121/47885142272) |
