@@ -1,4 +1,4 @@
-# Scout feed, last run 2026-12-26 14:56 UK
+# Scout feed, last run 2026-12-29 21:09 UK
 
 | Pri | Firm | Role | Type | Deadline | Rolling | Status | Found | Link |
 |---|---|---|---|---|---|---|---|---|

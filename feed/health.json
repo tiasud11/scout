@@ -1,8 +1,8 @@
 {
- "run": "2026-12-26 14:56",
+ "run": "2026-12-29 21:09",
  "haiku": false,
- "opened": 33,
- "new": 21,
+ "opened": 16,
+ "new": 4,
  "sources": [
   {
    "source": "hsbc",
@@ -18,8 +18,7 @@
   {
    "source": "ing",
    "ok": true,
-   "items": 0,
-   "warn": "zero items, selector or URL may have changed"
+   "items": 20
   },
   {
    "source": "natixis",
@@ -63,8 +62,7 @@
   {
    "source": "peel-hunt",
    "ok": true,
-   "items": 0,
-   "warn": "zero items, selector or URL may have changed"
+   "items": 10
   },
   {
    "source": "investec",
@@ -254,7 +252,7 @@
   {
    "source": "insight-investment",
    "ok": true,
-   "items": 51
+   "items": 52
   },
   {
    "source": "aviva-investors",
@@ -319,8 +317,7 @@
   {
    "source": "aon",
    "ok": true,
-   "items": 0,
-   "warn": "zero items, selector or URL may have changed"
+   "items": 18
   },
   {
    "source": "marsh",
@@ -335,12 +332,13 @@
   {
    "source": "wise",
    "ok": true,
-   "items": 22
+   "items": 19
   },
   {
    "source": "beazley",
    "ok": true,
-   "items": 3
+   "items": 0,
+   "warn": "zero items, selector or URL may have changed"
   },
   {
    "source": "aviva",
@@ -362,7 +360,7 @@
   {
    "source": "monzo",
    "ok": true,
-   "items": 63
+   "items": 60
   },
   {
    "source": "starling",
@@ -382,12 +380,12 @@
   {
    "source": "gocardless",
    "ok": true,
-   "items": 27
+   "items": 26
   },
   {
    "source": "trackr-summer",
    "ok": true,
-   "items": 648
+   "items": 650
   },
   {
    "source": "trackr-spring",
@@ -408,12 +406,12 @@
   {
    "source": "ratemyplacement",
    "ok": true,
-   "items": 383
+   "items": 384
   },
   {
    "source": "targetjobs",
    "ok": true,
-   "items": 59
+   "items": 60
   },
   {
    "source": "jointheintake",
