@@ -45223,5 +45223,79 @@
   "classified_by": "rules",
   "priority": "P3",
   "posting_text": "feed/postings/452c4b164ddd2b6b.txt"
+ },
+ {
+  "id": "3bec927c673ee17d",
+  "firm": "Oaktree Capital",
+  "role_title": "https://www.reuters.com/commentary/reuters-ope",
+  "division": "",
+  "location": "",
+  "url": "https://www.reuters.com/commentary/reuters-open-interest/how-credit-investors-can-navigate-three-key-scenarios-2027-danielle-poli-2026-12-23/",
+  "source": "oaktree",
+  "date_posted": null,
+  "date_found": "2026-12-30",
+  "deadline": null,
+  "rolling": false,
+  "type": "unknown",
+  "eligibility": "check",
+  "eligibility_notes": [
+   "programme type not explicit, confirm summer 2027 or spring 2027",
+   "no programme year stated",
+   "graduation year not stated",
+   "location not stated"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "f49af45d2ca62d1e",
+  "firm": "Wise",
+  "role_title": "Internal Audit Senior Specialist",
+  "division": "",
+  "location": "London",
+  "url": "https://wise.jobs/job/internal-audit-senior-specialist-in-london-jid-4418",
+  "source": "wise",
+  "date_posted": null,
+  "date_found": "2026-12-30",
+  "deadline": null,
+  "rolling": false,
+  "type": "unknown",
+  "eligibility": "check",
+  "eligibility_notes": [
+   "programme type not explicit, confirm summer 2027 or spring 2027",
+   "no programme year stated",
+   "graduation year not stated"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3",
+  "posting_text": "feed/postings/f49af45d2ca62d1e.txt"
+ },
+ {
+  "id": "e16cfefcf92ea01e",
+  "firm": "ratemyplacement",
+  "role_title": "View Job",
+  "division": "",
+  "location": "London",
+  "url": "https://higherin.com/jobs/47509/realise/early-years-educator-level-3-apprenticeship-willows-preschool-colliers-wood-2027",
+  "source": "ratemyplacement",
+  "date_posted": null,
+  "date_found": "2026-12-30",
+  "deadline": "2026-12-31",
+  "rolling": true,
+  "type": "unknown",
+  "eligibility": "check",
+  "eligibility_notes": [
+   "programme type not explicit, confirm summer 2027 or spring 2027",
+   "graduation year not stated"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P1",
+  "posting_text": "feed/postings/e16cfefcf92ea01e.txt"
  }
 ]

@@ -18258,5 +18258,181 @@
   "injection_suspect": false,
   "classified_by": "rules",
   "priority": "P3"
+ },
+ {
+  "id": "f4de8df16cb04cf0",
+  "firm": "Monzo",
+  "role_title": "Business Recruiter",
+  "division": "",
+  "location": "Dublin",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8522138",
+  "source": "monzo",
+  "date_posted": "2026-12-30",
+  "date_found": "2026-12-30",
+  "deadline": null,
+  "rolling": false,
+  "type": "unknown",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "location 'Dublin' is not London"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "5b1636a47c792232",
+  "firm": "ratemyplacement",
+  "role_title": "Early Years Educator Level 3 Apprenticeship - Willows Preschool Wimbledon 2027 Realise Deadline: 31st December 2026 Start Date: 2026-12-04 Level 3 Apprenticeship £320 per week, Plus benefits London",
+  "division": "",
+  "location": "",
+  "url": "https://higherin.com/jobs/47503/realise/early-years-educator-level-3-apprenticeship-willows-preschool-wimbledon-2027",
+  "source": "ratemyplacement",
+  "date_posted": null,
+  "date_found": "2026-12-30",
+  "deadline": null,
+  "rolling": false,
+  "type": "other",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "not an internship or spring week (graduate, placement or experienced)"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "cc636add8a44d5da",
+  "firm": "ratemyplacement",
+  "role_title": "Early Years Educator Level 3 Apprenticeship - Fennies Clapham Road 2027 Realise Deadline: 31st December 2026 Start Date: 2027-01-04 Level 3 Apprenticeship £330 per week, £330.00 - £524.29 per week Plus benefits London",
+  "division": "",
+  "location": "",
+  "url": "https://higherin.com/jobs/47511/realise/early-years-educator-level-3-apprenticeship-fennies-clapham-road-2027",
+  "source": "ratemyplacement",
+  "date_posted": null,
+  "date_found": "2026-12-30",
+  "deadline": null,
+  "rolling": false,
+  "type": "other",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "not an internship or spring week (graduate, placement or experienced)"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "568c4fc077728eee",
+  "firm": "ratemyplacement",
+  "role_title": "Graduate Trainee - Science Criticality Safety Assessor - 2027 AWE Deadline: 31st December 2026 Start Date: 2027-09-01 Graduate Scheme £32,000 per year, Plus benefits Aldermaston",
+  "division": "",
+  "location": "",
+  "url": "https://higherin.com/jobs/47856/awe/graduate-trainee-science-criticality-safety-assessor-2027",
+  "source": "ratemyplacement",
+  "date_posted": null,
+  "date_found": "2026-12-30",
+  "deadline": null,
+  "rolling": false,
+  "type": "other",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "not an internship or spring week (graduate, placement or experienced)"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "e7e13803ebcc66a2",
+  "firm": "ratemyplacement",
+  "role_title": "Early Years Educator Level 3 Apprenticeship - Willows Preschool Hammersmith 2027 Realise Deadline: 31st December 2026 Start Date: 2027-01-04 Level 3 Apprenticeship £320 per week, £320.00 - £508.40 per week London",
+  "division": "",
+  "location": "",
+  "url": "https://higherin.com/jobs/47591/realise/early-years-educator-level-3-apprenticeship-willows-preschool-hammersmith-2027",
+  "source": "ratemyplacement",
+  "date_posted": null,
+  "date_found": "2026-12-30",
+  "deadline": null,
+  "rolling": false,
+  "type": "other",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "not an internship or spring week (graduate, placement or experienced)"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "b6add901fff1eec2",
+  "firm": "ratemyplacement",
+  "role_title": "Technical Graduate - Belfast - December 2026 CGI Deadline: 31st December 2026 Start Date: 2026-12-01 Graduate Job Competitive, Plus benefits Belfast",
+  "division": "",
+  "location": "",
+  "url": "https://higherin.com/jobs/47494/cgi/technical-graduate-belfast-december-2026",
+  "source": "ratemyplacement",
+  "date_posted": null,
+  "date_found": "2026-12-30",
+  "deadline": null,
+  "rolling": false,
+  "type": "unknown",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "programme year ['2026'] not 2027"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "d9483c7215467577",
+  "firm": "ratemyplacement",
+  "role_title": "Risk & Compliance Graduate (Stirling) 2027 M&G plc Deadline: 31st December 2026 Graduate Scheme Stirling",
+  "division": "",
+  "location": "",
+  "url": "https://higherin.com/jobs/47133/mg-plc/risk-compliance-graduate-stirling-2027",
+  "source": "ratemyplacement",
+  "date_posted": null,
+  "date_found": "2026-12-30",
+  "deadline": null,
+  "rolling": false,
+  "type": "other",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "not an internship or spring week (graduate, placement or experienced)"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "46e445f7a0bbae64",
+  "firm": "ratemyplacement",
+  "role_title": "Engineering Graduate 2027 AWE Deadline: 31st December 2026 Graduate Scheme £32,000 per year Aldermaston",
+  "division": "",
+  "location": "",
+  "url": "https://higherin.com/jobs/47011/awe/engineering-graduate-2027",
+  "source": "ratemyplacement",
+  "date_posted": null,
+  "date_found": "2026-12-30",
+  "deadline": null,
+  "rolling": false,
+  "type": "other",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "not an internship or spring week (graduate, placement or experienced)"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
  }
 ]
