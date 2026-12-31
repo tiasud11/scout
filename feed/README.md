@@ -1,4 +1,4 @@
-# Scout feed, last run 2026-12-30 21:07 UK
+# Scout feed, last run 2026-12-31 20:55 UK
 
 | Pri | Firm | Role | Type | Deadline | Rolling | Status | Found | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -157,6 +157,7 @@
 | P1 | ratemyplacement | Marine Project Management & Business Support Placement 2027 Cummins Deadline: 30th Decembe | unknown | 2026-12-30 | yes | check | 2026-12-26 | [open](https://higherin.com/jobs/46338/cummins/marine-project-management-business-support-placement-2027) |
 | P1 | ratemyplacement | View Job | unknown | 2026-12-31 | yes | check | 2026-12-30 | [open](https://higherin.com/jobs/47509/realise/early-years-educator-level-3-apprenticeship-willows-preschool-colliers-wood-2027) |
 | P1 | trackr-summer | Summer Associate 2027 | summer | 2027-01-03 | yes | eligible | 2026-09-20 | [open](https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/user-566977/xf-ca8ef72fc76e/candidate/so/pm/1/pl/1/opp/4121-London-Office-Summer-Associate-2027/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
+| P1 | targetjobs | Research Analyst/Writer | unknown | 2027-01-04 |  | check | 2026-12-31 | [open](https://chambers-people.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN1263&) |
 | P1 | trackr-spring | Commercial Internship Week 2027 (North) | summer_likely | 2027-01-15 | yes | check | 2026-11-05 | [open](https://pg.wd5.myworkdayjobs.com/en-GB/1000/job/Harrogate/Commercial-Internship-Week-2027--North--Event_R000162326?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr) |
 | P1 | trackr-summer | Assessed Internship Programme 2027 | summer_likely | 2027-01-31 | yes | check | 2026-09-19 | [open](https://shell.wd3.myworkdayjobs.com/en-GB/ShellCareers/job/London---Shell-Centre/Shell-Assessed-Internship-Programme-2027---United-Kingdom_R205154?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=APPLICANT_SOURCE_NewChannel) |
 | P1 | Morgan Stanley | 2027 Spring Insight: Operations (Glasgow) | spring | 2027-03-21 | yes | check | 2026-10-26 | [open](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22398-2027-Spring-Insight-Operations-Glasgow/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027) |
@@ -601,4 +602,3 @@
 | P3 | ING | Business Analyst PSS SEPA Direct Debit @ING Hubs Romania | unknown | ? |  | check | 2026-11-07 | [open](https://www.ing.jobs/en/job/bucharest/business-analyst-pss-sepa-direct-debit-ing-hubs-romania/3121/46684277376) |
 | P3 | ING | Internship Risk Culture & Behavioural Risk-2 | summer_likely | ? |  | check | 2026-11-30 | [open](https://www.ing.jobs/en/job/amsterdam/internship-risk-culture-and-behavioural-risk-2/3121/47377049664) |
 | P3 | ING | Internship Risk Culture & Behavioural Risk | summer_likely | ? |  | check | 2026-11-30 | [open](https://www.ing.jobs/en/job/amsterdam/internship-risk-culture-and-behavioural-risk/3121/47377049536) |
-| P3 | ING | Senior Specialist - Data Analyst | unknown | ? |  | check | 2026-12-15 | [open](https://www.ing.jobs/en/job/silesia/senior-specialist-data-analyst/3121/47792745536) |

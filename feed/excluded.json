@@ -18434,5 +18434,71 @@
   "injection_suspect": false,
   "classified_by": "rules",
   "priority": "P3"
+ },
+ {
+  "id": "4751dba8a4dc8c51",
+  "firm": "trackr-spring",
+  "role_title": "2027 Spring Insight Programme",
+  "division": "",
+  "location": "London",
+  "url": "https://pjtpartners.wd1.myworkdayjobs.com/en-US/Students/job/London/PJT-2027-Spring-Insight-Programme--London-_R0003635?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+  "source": "trackr-spring",
+  "date_posted": null,
+  "date_found": "2026-12-31",
+  "deadline": null,
+  "rolling": false,
+  "type": "spring",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "graduation window [(2029, 2029)] does not include 2028"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
+ },
+ {
+  "id": "8726149d32bb50ea",
+  "firm": "ratemyplacement",
+  "role_title": "Finance Internship 2027 - Edinburgh M&G plc Deadline: 31st December 2026 Start Date: 28 June 2027 Internship (1 Month+) Edinburgh",
+  "division": "",
+  "location": "London",
+  "url": "https://higherin.com/jobs/47048/mg-plc/finance-internship-2027-edinburgh",
+  "source": "ratemyplacement",
+  "date_posted": null,
+  "date_found": "2026-12-31",
+  "deadline": "2026-12-31",
+  "rolling": true,
+  "type": "summer_likely",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "graduation window [(2027, 2027)] does not include 2028"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P1"
+ },
+ {
+  "id": "63b810c1730a28a4",
+  "firm": "targetjobs",
+  "role_title": "Graduate - Supply Chain",
+  "division": "",
+  "location": "St Albans",
+  "url": "https://careers.premierfoods.co.uk/job-invite/11516/",
+  "source": "targetjobs",
+  "date_posted": null,
+  "date_found": "2026-12-31",
+  "deadline": null,
+  "rolling": false,
+  "type": "unknown",
+  "eligibility": "excluded",
+  "eligibility_notes": [
+   "location 'St Albans' is not London"
+  ],
+  "ai_policy": null,
+  "injection_suspect": false,
+  "classified_by": "rules",
+  "priority": "P3"
  }
 ]
